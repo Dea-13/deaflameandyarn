@@ -38,6 +38,7 @@
 </head>
 
 <body>
+   <!-- <canvas id="snow-canvas"></canvas> -->
    <div class="header_section header_bg">
       <div class="container">
          <nav class="navbar navbar-expand-lg navbar-light bg-light">
@@ -60,9 +61,9 @@
                   <li class="nav-item">
                      <a class="nav-link" href="knitted-toys.html">Плетива</a>
                   </li>
-                  <li class="nav-item">
+                  <!-- <li class="nav-item">
                      <a class="nav-link" href="services.html">Услуги</a>
-                  </li>
+                  </li> -->
                   <!-- <li class="nav-item">
                         <a class="nav-link" href="blog.html">Blog</a>
                      </li> -->
@@ -151,6 +152,79 @@
             }
          });
       });
+
+      // (function () {
+      //    const canvas = document.getElementById("snow-canvas");
+      //    const ctx = canvas.getContext("2d");
+
+      //    let w, h;
+      //    let flakes = [];
+
+      //    function resize() {
+      //       w = canvas.width = window.innerWidth;
+      //       h = canvas.height = window.innerHeight;
+      //    }
+
+      //    window.addEventListener("resize", resize);
+      //    resize();
+
+      //    function Snowflake() {
+      //       this.x = Math.random() * w;
+      //       this.y = Math.random() * h;
+      //       this.r = Math.random() * 6 + 3;
+      //       this.speed = Math.random() * 0.4 + 0.2;
+      //    }
+
+      //    Snowflake.prototype.update = function () {
+      //       this.y += this.speed;
+      //       if (this.y > h) {
+      //          this.y = -10;
+      //          this.x = Math.random() * w;
+      //       }
+      //    };
+
+      //    Snowflake.prototype.draw = function () {
+      //       ctx.save();
+      //       ctx.translate(this.x, this.y);
+      //       ctx.strokeStyle = "rgba(255,255,255,0.9)";
+      //       ctx.lineWidth = 1.2;
+
+      //       const r = this.r * 1.6; // размер на снежинката
+
+      //       // 6 лъча (класическа снежинка)
+      //       for (let i = 0; i < 6; i++) {
+      //          ctx.rotate(Math.PI / 3);
+      //          ctx.beginPath();
+      //          ctx.moveTo(0, 0);
+      //          ctx.lineTo(0, r);
+      //          ctx.stroke();
+
+      //          // малки разклонения по лъча
+      //          ctx.beginPath();
+      //          ctx.moveTo(0, r * 0.6);
+      //          ctx.lineTo(r * 0.2, r * 0.8);
+      //          ctx.moveTo(0, r * 0.6);
+      //          ctx.lineTo(-r * 0.2, r * 0.8);
+      //          ctx.stroke();
+      //       }
+
+      //       ctx.restore();
+      //    };
+
+      //    function createFlakes() {
+      //       flakes = [];
+      //       for (let i = 0; i < 150; i++) { flakes.push(new Snowflake()); }
+      //    }
+
+      //    function animate() {
+      //       ctx.clearRect(0, 0, w, h);
+      //       flakes.forEach(f => { f.update(); f.draw(); });
+      //       requestAnimationFrame(animate);
+      //    }
+
+      //    createFlakes();
+      //    animate();
+      // })();
    </script>
    <!-- javascript -->
 </body>

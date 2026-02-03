@@ -32,6 +32,7 @@ body {
   line-height: 1.80857;
   font-weight: normal;
   overflow-x: hidden;
+  background: linear-gradient(to bottom, #ffeaf4, #f5cfe6);
 }
 
 a {
@@ -291,7 +292,7 @@ button {
 .banner_section {
   width: 100%;
   float: left;
-  padding: 30px 0px 145px 0px!important;
+  padding: 30px 0px 145px 0px !important;
 }
 
 .banner_taital {
@@ -496,7 +497,8 @@ button {
   /* background: #ffe9ec; */
 }
 
-.candles-page .cream_box, .toys-page .cream_box {
+.candles-page .cream_box,
+.toys-page .cream_box {
   width: 100%;
   float: left;
   /* background-image: linear-gradient(0deg, #ffffff 37%, #f2f2f0 37%); */
@@ -510,7 +512,8 @@ button {
   background-size: contain; /* Resize the background image to cover the entire container */
 }
 
-.candles-page .cream_box-halloween, .toys-page .cream_box-halloween {
+.candles-page .cream_box-halloween,
+.toys-page .cream_box-halloween {
   width: 100%;
   float: left;
   /* background-image: linear-gradient(0deg, #ffffff 37%, #f2f2f0 37%); */
@@ -1065,8 +1068,8 @@ textarea#comment.update_mail::placeholder {
 
 .home-page .cream_img img,
 .home-page .cream_img-halloween img {
-  height: 260px!important;
-  width: 350px!important;
+  height: 260px !important;
+  width: 350px !important;
 }
 
 .col-md-3 img {
@@ -1142,7 +1145,7 @@ tbody tr:nth-child(even) {
   .fixed-size img {
     position: relative;
     width: 540px;
-    height: 260px!important;
+    height: 260px !important;
     /* top: -50px; */
   }
 
@@ -1150,7 +1153,8 @@ tbody tr:nth-child(even) {
     border: none;
   }
 
-  table, thead {
+  table,
+  thead {
     width: 100%;
     border-collapse: collapse;
     margin-top: 10px;
@@ -1183,13 +1187,14 @@ table .p-1 {
 }
 
 .text-start {
-  text-align: start!important;
+  text-align: start !important;
 }
 
 .halloween-title {
   font-family: "Creepster", cursive;
   color: orange;
-  text-shadow: 2px 2px 6px black, 0 0 0px #ff7518, 0 0 13px #ff4500, 0 0 39px #ff0000;
+  text-shadow: 2px 2px 6px black, 0 0 0px #ff7518, 0 0 13px #ff4500,
+    0 0 39px #ff0000;
   animation: flicker 2s infinite alternate;
 }
 
@@ -1211,10 +1216,10 @@ table .p-1 {
 
 .lightbox-content,
 #lightbox-img {
-  width: -webkit-fill-available!important;
-  height: -webkit-fill-available!important;
-  max-width: -webkit-fill-available!important;
-  max-height: -webkit-fill-available!important;
+  width: -webkit-fill-available !important;
+  height: -webkit-fill-available !important;
+  max-width: -webkit-fill-available !important;
+  max-height: -webkit-fill-available !important;
   object-fit: contain;
 }
 
@@ -1228,7 +1233,7 @@ table .p-1 {
   top: 0;
   width: 100%;
   height: 100%;
-  background: rgba(0,0,0,0.9);
+  background: rgba(0, 0, 0, 0.9);
   text-align: center;
 }
 
@@ -1253,7 +1258,8 @@ table .p-1 {
 }
 
 /* Navigation arrows */
-.prev, .next {
+.prev,
+.next {
   cursor: pointer;
   position: absolute;
   top: 50%;
@@ -1266,7 +1272,8 @@ table .p-1 {
   transition: 0.3s;
 }
 
-.prev:hover, .next:hover {
+.prev:hover,
+.next:hover {
   color: #ff7518;
 }
 
@@ -1281,18 +1288,24 @@ table .p-1 {
 .halloween-title {
   font-family: "Creepster", cursive, sans-serif;
   color: #ff7518;
-  text-shadow: 
-    0 0 10px #ff7518,
-    0 0 20px #ff0000,
-    0 0 40px #ff0000;
+  text-shadow: 0 0 10px #ff7518, 0 0 20px #ff0000, 0 0 40px #ff0000;
   animation: flicker 2s infinite;
 }
 
 @keyframes flicker {
-  0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% {
+  0%,
+  19%,
+  21%,
+  23%,
+  25%,
+  54%,
+  56%,
+  100% {
     opacity: 1;
   }
-  20%, 24%, 55% {
+  20%,
+  24%,
+  55% {
     opacity: 0.4;
   }
 }
@@ -1304,7 +1317,39 @@ table .p-1 {
   border-radius: 10%;
 }
 
-.toys-page.gallery img{
+.toys-page.gallery img {
   width: -webkit-fill-available;
+  object-fit: contain;
+}
+
+#snow-canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 999999;
+}
+@media (prefers-reduced-motion: reduce) {
+  #snow-canvas {
+    display: none;
+  }
+}
+
+.rounded-christmas-images {
+  object-fit: cover!important;
+  border-radius: 20px!important;
+}
+
+.cream_img.christmas-main {
+  height: 520px;
+  object-fit: cover!important;
+  border-radius: 20px!important;
+}
+
+.cream_box-valentine img {
+  width: -webkit-fill-available;
+  max-width: -webkit-fill-available;
   object-fit: contain;
 }

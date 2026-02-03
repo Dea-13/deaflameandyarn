@@ -1,354 +1,426 @@
 <!DOCTYPE html>
 <html lang="bg">
-   <head>
-      <!-- basic -->
-      <meta charset="utf-8">
-      <meta http-equiv="X-UA-Compatible" content="IE=edge">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-      <!-- site metas -->
-      <title>Ръчно изработени плетени играчки и свещи | DeaFlame & Yarn</title>
-      <meta name="keywords" content="ръчно изработени свещи, плетени играчки, хендмейд подаръци, плетива на една кука, персонализирани плетива, ръчни изделия по поръчка, арт свещи">
-      <meta name="description" content="Открийте уникални ръчно изработени свещи и плетени изделия. Идеални за подарък или уют в дома. Персонализирани поръчки с внимание към детайла.">
-      <meta name="author" content="">
-      <meta property="og:title" content="DeaFlame & Yarn – Ръчно изработени свещи и плетива">
-      <meta property="og:description" content="Уникални ръчни изделия – свещи, плетени играчки и още. Създадени с любов и внимание към детайла.">
-      <meta property="og:image" content="https://deaflameandyarn.netlify.app/images/logo_original.webp"> <!-- замени с реален URL към снимка -->
-      <meta property="og:url" content="https://deaflameandyarn.netlify.app/">
-      <meta property="og:type" content="website">
 
-      <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
-      <!-- bootstrap css -->
-      <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css">
-      <!-- style css -->
-      <link rel="stylesheet" type="text/css" href="css/style.css">
-      <!-- Responsive-->
-      <link rel="stylesheet" href="css/responsive.css">
-      <!-- fevicon -->
-      <link rel="icon" href="images/mini-logo.webp" type="image/gif" />
-      <!-- font css -->
-      <link href="https://fonts.googleapis.com/css?family=Roboto:400,500,700&display=swap" rel="stylesheet">
-      <!-- Scrollbar Custom CSS -->
-      <link rel="stylesheet" href="css/jquery.mCustomScrollbar.min.css">
-      <!-- Tweaks for older IEs-->
-      <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
-   </head>
-   <body>
-      <div class="header_section">
-         <div class="container">
-            <nav class="navbar navbar-expand-lg navbar-light bg-light">
-               <a class="navbar-brand" href="/"><img  alt="gallery-image" loading="lazy" src="images/logo_original.webp" width="340"></a>
-               <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+<head>
+   <!-- basic -->
+   <meta charset="utf-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+   <!-- site metas -->
+   <title>Ръчно изработени плетени играчки и свещи | DeaFlame & Yarn</title>
+   <meta name="keywords"
+      content="ръчно изработени свещи, плетени играчки, хендмейд подаръци, плетива на една кука, персонализирани плетива, ръчни изделия по поръчка, арт свещи">
+   <meta name="description"
+      content="Открийте уникални ръчно изработени свещи и плетени изделия. Идеални за подарък или уют в дома. Персонализирани поръчки с внимание към детайла.">
+   <meta name="author" content="">
+   <meta property="og:title" content="DeaFlame & Yarn – Ръчно изработени свещи и плетива">
+   <meta property="og:description"
+      content="Уникални ръчни изделия – свещи, плетени играчки и още. Създадени с любов и внимание към детайла.">
+   <meta property="og:image" content="https://deaflameandyarn.netlify.app/images/logo_original.webp">
+   <!-- замени с реален URL към снимка -->
+   <meta property="og:url" content="https://deaflameandyarn.netlify.app/">
+   <meta property="og:type" content="website">
+
+   <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+   <!-- bootstrap css -->
+   <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css">
+   <!-- style css -->
+   <link rel="stylesheet" type="text/css" href="css/style.css">
+   <!-- Responsive-->
+   <link rel="stylesheet" href="css/responsive.css">
+   <!-- fevicon -->
+   <link rel="icon" href="images/mini-logo.webp" type="image/gif" />
+   <!-- font css -->
+   <link href="https://fonts.googleapis.com/css?family=Roboto:400,500,700&display=swap" rel="stylesheet">
+   <!-- Scrollbar Custom CSS -->
+   <link rel="stylesheet" href="css/jquery.mCustomScrollbar.min.css">
+   <!-- Tweaks for older IEs-->
+   <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+</head>
+
+<body>
+   <!-- <canvas id="snow-canvas"></canvas> -->
+   <div class="header_section">
+      <div class="container">
+         <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <a class="navbar-brand" href="/"><img alt="gallery-image" loading="lazy" src="images/logo_original.webp"
+                  width="340"></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+               aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
                <span class="navbar-toggler-icon"></span>
-               </button>
-               <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                  <ul class="navbar-nav ml-auto nav">
-                     <li class="nav-item">
-                        <a class="nav-link" href="index.html">Начало</a>
-                     </li>
-                     <!-- <li class="nav-item">
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+               <ul class="navbar-nav ml-auto nav">
+                  <li class="nav-item">
+                     <a class="nav-link" href="index.html">Начало</a>
+                  </li>
+                  <!-- <li class="nav-item">
                         <a class="nav-link" href="about.html">About</a>
                      </li> -->
-                     <li class="nav-item">
-                        <a class="nav-link" href="candles.html">Свещи</a>
-                     </li>
-                     <li class="nav-item">
-                        <a class="nav-link" href="knitted-toys.html">Плетива</a>
-                     </li>
-                     <li class="nav-item">
-                        <a class="nav-link" href="services.html">Услуги</a>
-                     </li>
-                     <!-- <li class="nav-item">
+                  <li class="nav-item">
+                     <a class="nav-link" href="candles.html">Свещи</a>
+                  </li>
+                  <li class="nav-item">
+                     <a class="nav-link" href="knitted-toys.html">Плетива</a>
+                  </li>
+                  <!-- <li class="nav-item">
+                     <a class="nav-link" href="services.html">Услуги</a>
+                  </li> -->
+                  <!-- <li class="nav-item">
                         <a class="nav-link" href="blog.html">Blog</a>
                      </li> -->
-                     <li class="nav-item">
-                        <a class="nav-link" href="contact.html">Контакти</a>
-                     </li>
-                  </ul>
-               </div>
-            </nav>
-         </div>
-         <!-- banner section start --> 
-         <div class="banner_section layout_padding">
-            <div class="container">
-               <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
-                  <ol class="carousel-indicators">
-                     <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active dot"></li>
-                     <li data-target="#carouselExampleIndicators" data-slide-to="1" class="dot"></li>
-                     <li data-target="#carouselExampleIndicators" data-slide-to="2" class="dot"></li>
-                     <li data-target="#carouselExampleIndicators" data-slide-to="3" class="dot"></li>
-                  </ol>
-                  <div class="carousel-inner" style="min-height: 490px;">
-                     <div class="carousel-item active">
-                        <div class="row">
-                           <div class="col-sm-6">
-                              <h1 class="banner_taital">„Светлина с душа – декоративни свещи за всеки дом“</h1>
-                              <p></p>
-                              <div class="started_text"><a href="candles.html">Разгледайте</a></div>
-                           </div>
-                           <div class="col-sm-6">
-                              <div class="banner_img fixed-size"><img  alt="gallery-image-1" loading="lazy" src="images/img-22.webp"></div>
-                           </div>
-                        </div>
-                     </div>
-                     <div class="carousel-item">
-                        <div class="row">
-                           <div class="col-sm-6">
-                              <h1 class="banner_taital">„Свещи, които разказват истории“</h1>
-                              <div class="started_text"><a href="candles.htm">Разгледайте</a></div>
-                           </div>
-                           <div class="col-sm-6">
-                              <div class="banner_img"><img  alt="gallery-image" loading="lazy" src="images/img-39.webp" style="top: -60px;"></div>
-                           </div>
-                        </div>
-                     </div>
-                     <div class="carousel-item">
-                        <div class="row">
-                           <div class="col-sm-6">
-                              <h1 class="banner_taital">Перфектният подарък – ръчно плетени с любов</h1>
-                              <div class="started_text"><a href="knitted-toys.html">Разгледайте</a></div>
-                           </div>
-                           <div class="col-sm-6">
-                              <div class="banner_img"><img  alt="gallery-image" loading="lazy" src="images/crochet/36.webp" style="top: -70px;"></div>
-                           </div>
-                        </div>
-                     </div>
-                     <div class="carousel-item">
-                        <div class="row">
-                           <div class="col-sm-6">
-                              <h1 class="banner_taital">Нежност, оплетена в прежда</h1>
-                              <div class="started_text"><a href="knitted-toys.html">Разгледайте</a></div>
-                           </div>
-                           <div class="col-sm-6">
-                              <div class="banner_img"><img  alt="gallery-image" loading="lazy" src="images/crochet/17.webp" style="top: -70px;"></div>
-                           </div>
-                        </div>
-                     </div>
-                  </div>
-               </div>
+                  <li class="nav-item">
+                     <a class="nav-link" href="contact.html">Контакти</a>
+                  </li>
+               </ul>
             </div>
-         </div>
-         <!-- banner section end -->
+         </nav>
       </div>
-      <!-- header section end -->
-      <!-- about sectuion start -->
-      <div class="about_section layout_padding">
+      <!-- banner section start -->
+      <div class="banner_section layout_padding">
          <div class="container">
-            <div class="row">
-               <div class="col-md-6">
-                  <div class="about_img"><img  alt="gallery-image" loading="lazy" src="images/animated-candle.webp"></div>
-               </div>
-               <div class="col-md-6">
-                  <h1 class="about_taital">Магията на ръчно изработените свещи</h1>
-                  <p class="about_text">✨ Добре дошли в света на ръчните декоративни свещи ✨</p>
-                  <p class="about_text"> Уют. Красота. Аромат.</p>
-                  <p class="about_text">
-                     В нашето ателие създаваме не просто свещи – създаваме настроение. Всяка свещ е ръчно изработена с внимание към детайла, с любов към естествените материали и вдъхновение от природата и сезоните.
-                  </p>
-                  <p class="about_text">🌿 100% натурален восък</p>
-                  <p class="about_text">🌸 Фини аромати от етерични масла</p>
-                  <p class="about_text">🕯 Уникален дизайн – всяка свещ е различна</p>
-                  <p class="about_text">
-                     Независимо дали търсиш нежен акцент за дома си, романтичен подарък или специална декорация за събитие – тук ще откриеш вдъхновение.
-                     Разгледай нашата колекция и открий свещта, която носи твоята светлина.
-                  </p>
-                  <p class="about_text">👉 Ръчно изработено. С грижа за теб и природата.</p>
+            <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+               <ol class="carousel-indicators">
+                  <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active dot"></li>
+                  <li data-target="#carouselExampleIndicators" data-slide-to="1" class="dot"></li>
+                  <li data-target="#carouselExampleIndicators" data-slide-to="2" class="dot"></li>
+                  <li data-target="#carouselExampleIndicators" data-slide-to="3" class="dot"></li>
+               </ol>
+               <div class="carousel-inner" style="min-height: 490px;">
+                  <div class="carousel-item active">
+                     <div class="row">
+                        <div class="col-sm-6">
+                           <h1 class="banner_taital">„Светлина с душа – декоративни свещи за всеки дом“</h1>
+                           <p></p>
+                           <div class="started_text"><a href="candles.html">Разгледайте</a></div>
+                        </div>
+                        <div class="col-sm-6">
+                           <div class="banner_img fixed-size"><img alt="gallery-image-1" loading="lazy"
+                                 src="images/img-22.webp"></div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="carousel-item">
+                     <div class="row">
+                        <div class="col-sm-6">
+                           <h1 class="banner_taital">„Свещи, които разказват истории“</h1>
+                           <div class="started_text"><a href="candles.htm">Разгледайте</a></div>
+                        </div>
+                        <div class="col-sm-6">
+                           <div class="banner_img"><img alt="gallery-image" loading="lazy" src="images/img-39.webp"
+                                 style="top: -60px;"></div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="carousel-item">
+                     <div class="row">
+                        <div class="col-sm-6">
+                           <h1 class="banner_taital">Перфектният подарък – ръчно плетени с любов</h1>
+                           <div class="started_text"><a href="knitted-toys.html">Разгледайте</a></div>
+                        </div>
+                        <div class="col-sm-6">
+                           <div class="banner_img"><img alt="gallery-image" loading="lazy" src="images/crochet/36.webp"
+                                 style="top: -70px;"></div>
+                        </div>
+                     </div>
+                  </div>
+                  <div class="carousel-item">
+                     <div class="row">
+                        <div class="col-sm-6">
+                           <h1 class="banner_taital">Нежност, оплетена в прежда</h1>
+                           <div class="started_text"><a href="knitted-toys.html">Разгледайте</a></div>
+                        </div>
+                        <div class="col-sm-6">
+                           <div class="banner_img"><img alt="gallery-image" loading="lazy" src="images/crochet/17.webp"
+                                 style="top: -70px;"></div>
+                        </div>
+                     </div>
+                  </div>
                </div>
             </div>
          </div>
       </div>
-      <!-- about sectuion end -->
-      <!-- cream sectuion start -->
-      <div class="cream_section layout_padding home-page">
-         <div class="container">
-            <div class="row">
-               <div class="col-md-12">
-                  <h1 class="cream_taital main-cream-page">Уют, вдъхновение и аромат в една свещ</h1>
-               </div>
+      <!-- banner section end -->
+   </div>
+   <!-- header section end -->
+   <!-- about sectuion start -->
+   <div class="about_section layout_padding">
+      <div class="container">
+         <div class="row">
+            <div class="col-md-6">
+               <div class="about_img"><img alt="gallery-image" loading="lazy" src="images/animated-candle.webp"></div>
             </div>
-            <div class="cream_section_2">
-               <div class="row">
-                  <div class="col-md-4">
-                     <div class="cream_box">
-                        <div class="cream_img"><img  alt="gallery-image" loading="lazy" src="images/candles_autumn/img-1.jpg"></div>
-                     </div>
-                  </div>
-                  <div class="col-md-4">
-                     <div class="cream_box">
-                        <div class="cream_img"><img  alt="gallery-image" loading="lazy" src="images/candles_autumn/img-2.png"></div>
-                     </div>
-                  </div>
-                  <div class="col-md-4">
-                     <div class="cream_box">
-                        <div class="cream_img"><img  alt="gallery-image" loading="lazy" src="images/candles_autumn/img-3.png"></div>
-                     </div>
-                  </div>
-               </div>
+            <div class="col-md-6">
+               <h1 class="about_taital">Магията на ръчно изработените свещи</h1>
+               <p class="about_text">✨ Добре дошли в света на ръчните декоративни свещи ✨</p>
+               <p class="about_text"> Уют. Красота. Аромат.</p>
+               <p class="about_text">
+                  В нашето ателие създаваме не просто свещи – създаваме настроение. Всяка свещ е ръчно изработена с
+                  внимание към детайла, с любов към естествените материали и вдъхновение от природата и сезоните.
+               </p>
+               <p class="about_text">🌿 100% натурален восък</p>
+               <p class="about_text">🌸 Фини аромати от етерични масла</p>
+               <p class="about_text">🕯 Уникален дизайн – всяка свещ е различна</p>
+               <p class="about_text">
+                  Независимо дали търсиш нежен акцент за дома си, романтичен подарък или специална декорация за събитие
+                  – тук ще откриеш вдъхновение.
+                  Разгледай нашата колекция и открий свещта, която носи твоята светлина.
+               </p>
+               <p class="about_text">👉 Ръчно изработено. С грижа за теб и природата.</p>
             </div>
-            <div class="cream_section_2">
-               <div class="row">
-                  <div class="col-md-4">
-                     <div class="cream_box">
-                        <div class="cream_img"><img  alt="gallery-image" loading="lazy" src="images/candles_autumn/img-4.jpg"></div>
-                     </div>
-                  </div>
-                  <div class="col-md-4">
-                     <div class="cream_box">
-                        <div class="cream_img"><img  alt="gallery-image" loading="lazy" src="images/candles_autumn/img-5.jpg"></div>
-                     </div>
-                  </div>
-                  <div class="col-md-4">
-                     <div class="cream_box">
-                        <div class="cream_img"><img  alt="gallery-image" loading="lazy" src="images/candles_autumn/img-6.jpg"></div>
-                     </div>
-                  </div>
-               </div>
-            </div>
-            <div class="cream_section_2">
-               <div class="row">
-                  <div class="col-md-4">
-                     <div class="cream_box">
-                        <div class="cream_img"><img  alt="gallery-image" loading="lazy" src="images/candles_autumn/img-7.jpg"></div>
-                     </div>
-                  </div>
-                  <div class="col-md-4">
-                     <div class="cream_box">
-                        <div class="cream_img"><img  alt="gallery-image" loading="lazy" src="images/candles_autumn/img-8.jpg"></div>
-                     </div>
-                  </div>
-                  <div class="col-md-4">
-                     <div class="cream_box">
-                        <div class="cream_img"><img  alt="gallery-image" loading="lazy" src="images/candles_autumn/img-9.jpg"></div>
-                     </div>
-                  </div>
-               </div>
-            </div>
-            <div class="cream_section_2">
-               <div class="row">
-                  <div class="col-md-4">
-                     <div class="cream_box">
-                        <div class="cream_img"><img  alt="gallery-image" loading="lazy" src="images/candles_autumn/img-10.jpg"></div>
-                     </div>
-                  </div>
-                  <div class="col-md-4">
-                     <div class="cream_box">
-                        <div class="cream_img"><img  alt="gallery-image" loading="lazy" src="images/candles_autumn/img-11.jpg"></div>
-                     </div>
-                  </div>
-               </div>
-            </div>
-            <div class="seemore_bt"><a href="candles.html">Вижте още</a></div>
          </div>
       </div>
-      <!-- cream sectuion end -->
+   </div>
+   <!-- about sectuion end -->
+   <!-- cream sectuion start -->
+   <div class="cream_section layout_padding home-page">
+      <div class="container">
+         <div class="row">
+            <div class="col-md-12">
+               <h1 class="cream_taital main-cream-page">Уют, вдъхновение и аромат в една свещ</h1>
+            </div>
+         </div>
+         <div class="cream_section_2">
+            <div class="row">
+               <div class="col-md-4">
+                  <div class="cream_box">
+                     <div class="cream_img"><img alt="gallery-image" loading="lazy"
+                           src="images/valentines/8.png"></div>
+                  </div>
+               </div>
+               <div class="col-md-4">
+                  <div class="cream_box">
+                     <div class="cream_img"><img alt="gallery-image" loading="lazy"
+                           src="images/valentines/9.png"></div>
+                  </div>
+               </div>
+               <div class="col-md-4">
+                  <div class="cream_box">
+                     <div class="cream_img"><img alt="gallery-image" loading="lazy"
+                           src="images/valentines/10.png"></div>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <div class="cream_section_2">
+            <div class="row">
+               <div class="col-md-4">
+                  <div class="cream_box">
+                     <div class="cream_img"><img alt="gallery-image" loading="lazy"
+                           src="images/valentines/11.png"></div>
+                  </div>
+               </div>
+               <div class="col-md-4">
+                  <div class="cream_box">
+                     <div class="cream_img"><img alt="gallery-image" loading="lazy"
+                           src="images/valentines/12.png"></div>
+                  </div>
+               </div>
+               <div class="col-md-4">
+                  <div class="cream_box">
+                     <div class="cream_img"><img alt="gallery-image" loading="lazy"
+                           src="images/valentines/13.png"></div>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <div class="cream_section_2">
+            <div class="row">
+               <div class="col-md-4">
+                  <div class="cream_box">
+                     <div class="cream_img"><img alt="gallery-image" loading="lazy"
+                           src="images/valentines/14.png"></div>
+                  </div>
+               </div>
+               <div class="col-md-4">
+                  <div class="cream_box">
+                     <div class="cream_img"><img alt="gallery-image" loading="lazy"
+                           src="images/valentines/15.png"></div>
+                  </div>
+               </div>
+               <div class="col-md-4">
+                  <div class="cream_box">
+                     <div class="cream_img"><img alt="gallery-image" loading="lazy"
+                           src="images/valentines/16.png"></div>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <div class="seemore_bt"><a href="candles.html">Вижте още</a></div>
+      </div>
+   </div>
+   <!-- cream sectuion end -->
 
-      <!-- about sectuion start -->
-      <div class="about_section layout_padding home-page">
-         <div class="container">
-            <div class="row">
-               <div class="col-md-6">
-                  <div class="about_img"><img  alt="gallery-image" loading="lazy" src="images/wmremove-transformed.webp"></div>
+   <!-- about sectuion start -->
+   <div class="about_section layout_padding home-page">
+      <div class="container">
+         <div class="row">
+            <div class="col-md-6">
+               <div class="about_img"><img alt="gallery-image" loading="lazy" src="images/wmremove-transformed.webp">
                </div>
-               <div class="col-md-6">
-                  <h1 class="about_taital">Ръчно плетени играчки, вдъхновени от детството</h1>
-                  <p class="about_text">Създаваме уникални плетени приятели с много любов и внимание към всеки детайл.</p>
-                  <p class="about_text">Всяка играчка е изработена ръчно с естествени материали –</p>
-                  <p class="about_text">безопасна, нежна и готова да зарадва малки и големи сърца.</p>
-                  <p class="about_text">👉 Ръчно изработено. С грижа за теб и природата.</p>
-               </div>
+            </div>
+            <div class="col-md-6">
+               <h1 class="about_taital">Ръчно плетени играчки, вдъхновени от детството</h1>
+               <p class="about_text">Създаваме уникални плетени приятели с много любов и внимание към всеки детайл.</p>
+               <p class="about_text">Всяка играчка е изработена ръчно с естествени материали –</p>
+               <p class="about_text">безопасна, нежна и готова да зарадва малки и големи сърца.</p>
+               <p class="about_text">👉 Ръчно изработено. С грижа за теб и природата.</p>
             </div>
          </div>
       </div>
-      <!-- about sectuion end -->
-      <!-- cream sectuion start -->
-      <div class="cream_section layout_padding home-page">
-         <div class="container">
-            <div class="row">
-               <div class="col-md-12">
-                  <h1 class="cream_taital main-cream-page">Уют, вдъхновение и аромат в една свещ</h1>
-               </div>
+   </div>
+   <!-- about sectuion end -->
+   <!-- cream sectuion start -->
+   <div class="cream_section layout_padding home-page">
+      <div class="container">
+         <div class="row">
+            <div class="col-md-12">
+               <h1 class="cream_taital main-cream-page">Уют, вдъхновение и аромат в една свещ</h1>
             </div>
-            <div class="cream_section_2">
-               <div class="row">
-                  <div class="col-md-4">
-                     <div class="cream_box">
-                        <div class="cream_img"><img  alt="gallery-image" loading="lazy" src="images/crochet_autumn/img-1.jpg"></div>
-                     </div>
-                  </div>
-                  <div class="col-md-4">
-                     <div class="cream_box">
-                        <div class="cream_img"><img  alt="gallery-image" loading="lazy" src="images/crochet_autumn/img-2.jpg"></div>
-                     </div>
-                  </div>
-                  <div class="col-md-4">
-                     <div class="cream_box">
-                        <div class="cream_img"><img  alt="gallery-image" loading="lazy" src="images/crochet_autumn/img-4.jpg"></div>
-                     </div>
-                  </div>
-               </div>
-            </div>
-            <div class="cream_section_2">
-               <div class="row">
-                  <div class="col-md-4">
-                     <div class="cream_box">
-                        <div class="cream_img"><img  alt="gallery-image" loading="lazy" src="images/crochet_autumn/img-5.jpg"></div>
-                     </div>
-                  </div>
-                  <div class="col-md-4">
-                     <div class="cream_box">
-                        <div class="cream_img"><img  alt="gallery-image" loading="lazy" src="images/crochet_autumn/img-6.jpg"></div>
-                     </div>
-                  </div>
-                  <div class="col-md-4">
-                     <div class="cream_box">
-                        <div class="cream_img"><img  alt="gallery-image" loading="lazy" src="images/crochet_autumn/img-7.jpg"></div>
-                     </div>
-                  </div>
-               </div>
-            </div>
-            <div class="cream_section_2">
-               <div class="row">
-                  <div class="col-md-4">
-                     <div class="cream_box">
-                        <div class="cream_img"><img  alt="gallery-image" loading="lazy" src="images/crochet/30.webp"></div>
-                     </div>
-                  </div>
-                  <div class="col-md-4">
-                     <div class="cream_box">
-                        <div class="cream_img"><img  alt="gallery-image" loading="lazy" src="images/crochet/35.webp"></div>
-                     </div>
-                  </div>
-                  <div class="col-md-4">
-                     <div class="cream_box">
-                        <div class="cream_img"><img  alt="gallery-image" loading="lazy" src="images/crochet/31.webp"></div>
-                     </div>
-                  </div>
-               </div>
-            </div>
-            <div class="seemore_bt"><a href="knitted-toys.html">Вижте още</a></div>
          </div>
+         <div class="cream_section_2">
+            <div class="row">
+               <div class="col-md-4">
+                  <div class="cream_box">
+                     <div class="cream_img"><img alt="gallery-image" loading="lazy"
+                           src="images/valentines/2.png"></div>
+                  </div>
+               </div>
+               <div class="col-md-4">
+                  <div class="cream_box">
+                     <div class="cream_img"><img alt="gallery-image" loading="lazy"
+                           src="images/valentines/3.png"></div>
+                  </div>
+               </div>
+               <div class="col-md-4">
+                  <div class="cream_box">
+                     <div class="cream_img"><img alt="gallery-image" loading="lazy"
+                           src="images/valentines/4.png"></div>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <div class="cream_section_2">
+            <div class="row">
+               <div class="col-md-4">
+                  <div class="cream_box">
+                     <div class="cream_img"><img alt="gallery-image" loading="lazy"
+                           src="images/valentines/5.png"></div>
+                  </div>
+               </div>
+               <div class="col-md-4">
+                  <div class="cream_box">
+                     <div class="cream_img"><img alt="gallery-image" loading="lazy"
+                           src="images/valentines/6.png"></div>
+                  </div>
+               </div>
+               <div class="col-md-4">
+                  <div class="cream_box">
+                     <div class="cream_img"><img alt="gallery-image" loading="lazy"
+                           src="images/valentines/7.png"></div>
+                  </div>
+               </div>
+            </div>
+         </div>
+         <div class="seemore_bt"><a href="knitted-toys.html">Вижте още</a></div>
       </div>
-      <!-- cream sectuion end -->
-      <!-- Javascript files-->
-      <script src="js/jquery.min.js" defer></script>
-      <script src="js/popper.min.js" defer></script>
-      <script src="js/bootstrap.bundle.min.js" defer></script>
-      <script src="js/jquery-3.0.0.min.js" defer></script>
-      <script src="js/plugin.js" defer></script>
-      <!-- sidebar -->
-      <script src="js/jquery.mCustomScrollbar.concat.min.js" defer></script>
-      <script src="js/custom.js" defer></script>
-      <script>
-         document.addEventListener('DOMContentLoaded', () => {
-            const current = window.location.pathname.split('/').pop();
-            document.querySelectorAll('.nav a').forEach(link => {
-               const href = link.getAttribute('href');
-               if (href === current || (href === '/' && current === '')) {
-                  link.classList.add('active');
-               }
-            });
+   </div>
+   <!-- cream sectuion end -->
+   <!-- Javascript files-->
+   <script src="js/jquery.min.js" defer></script>
+   <script src="js/popper.min.js" defer></script>
+   <script src="js/bootstrap.bundle.min.js" defer></script>
+   <script src="js/jquery-3.0.0.min.js" defer></script>
+   <script src="js/plugin.js" defer></script>
+   <!-- sidebar -->
+   <script src="js/jquery.mCustomScrollbar.concat.min.js" defer></script>
+   <script src="js/custom.js" defer></script>
+   <script>
+      document.addEventListener('DOMContentLoaded', () => {
+         const current = window.location.pathname.split('/').pop();
+         document.querySelectorAll('.nav a').forEach(link => {
+            const href = link.getAttribute('href');
+            if (href === current || (href === '/' && current === '')) {
+               link.classList.add('active');
+            }
          });
-      </script>
-      <!-- javascript --> 
-   </body>
+      });
+
+      // (function () {
+      //    const canvas = document.getElementById("snow-canvas");
+      //    const ctx = canvas.getContext("2d");
+
+      //    let w, h;
+      //    let flakes = [];
+
+      //    function resize() {
+      //       w = canvas.width = window.innerWidth;
+      //       h = canvas.height = window.innerHeight;
+      //    }
+
+      //    window.addEventListener("resize", resize);
+      //    resize();
+
+      //    function Snowflake() {
+      //       this.x = Math.random() * w;
+      //       this.y = Math.random() * h;
+      //       this.r = Math.random() * 6 + 3;
+      //       this.speed = Math.random() * 0.4 + 0.2;
+      //    }
+
+      //    Snowflake.prototype.update = function () {
+      //       this.y += this.speed;
+      //       if (this.y > h) {
+      //          this.y = -10;
+      //          this.x = Math.random() * w;
+      //       }
+      //    };
+
+      //    Snowflake.prototype.draw = function () {
+      //       ctx.save();
+      //       ctx.translate(this.x, this.y);
+      //       ctx.strokeStyle = "rgba(255,255,255,0.9)";
+      //       ctx.lineWidth = 1.2;
+
+      //       const r = this.r * 1.6; // размер на снежинката
+
+      //       // 6 лъча (класическа снежинка)
+      //       for (let i = 0; i < 6; i++) {
+      //          ctx.rotate(Math.PI / 3);
+      //          ctx.beginPath();
+      //          ctx.moveTo(0, 0);
+      //          ctx.lineTo(0, r);
+      //          ctx.stroke();
+
+      //          // малки разклонения по лъча
+      //          ctx.beginPath();
+      //          ctx.moveTo(0, r * 0.6);
+      //          ctx.lineTo(r * 0.2, r * 0.8);
+      //          ctx.moveTo(0, r * 0.6);
+      //          ctx.lineTo(-r * 0.2, r * 0.8);
+      //          ctx.stroke();
+      //       }
+
+      //       ctx.restore();
+      //    };
+
+      //    function createFlakes() {
+      //       flakes = [];
+      //       for (let i = 0; i < 150; i++) { flakes.push(new Snowflake()); }
+      //    }
+
+      //    function animate() {
+      //       ctx.clearRect(0, 0, w, h);
+      //       flakes.forEach(f => { f.update(); f.draw(); });
+      //       requestAnimationFrame(animate);
+      //    }
+
+      //    createFlakes();
+      //    animate();
+      // })();
+   </script>
+   <!-- javascript -->
+</body>
+
 </html>
