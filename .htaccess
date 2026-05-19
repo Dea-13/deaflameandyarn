@@ -1,0 +1,15 @@
+# WAMP/Apache: serve the built site from _site/ (run "npm run build" first)
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Allow direct access to build output paths
+  RewriteRule ^_site/ - [L]
+
+  # Don't expose dev folders via rewrite
+  RewriteRule ^(src|node_modules|scripts|legacy)/ - [F,L]
+
+  RewriteRule ^$ _site/ [L]
+  RewriteRule ^(.*)$ _site/$1 [L]
+</IfModule>
+
+DirectoryIndex index.html

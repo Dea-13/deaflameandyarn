@@ -1,0 +1,49 @@
+---
+layout: layouts/page.njk
+permalink: candles.html
+navActive: candles
+headerBg: true
+title: Арт и ароматни свещи – Ръчно изработени | DeaFlame & Yarn
+keywords: ръчно изработени свещи, плетени играчки, хендмейд подаръци, плетива на една кука, персонализирани плетива, ръчни изделия по поръчка, арт свещи
+description: Разгледайте нашата колекция от ръчно изработени свещи – уникални форми, натурални аромати, стилен дизайн. Подходящи за подарък или декорация.
+ogTitle: Ръчно изработени арт свещи | DeaFlame & Yarn
+ogDescription: Ароматни и декоративни свещи, създадени с финес. Перфектен подарък за уют и стил.
+ogImage: https://deaflameandyarn.netlify.app/images/animated-candle.webp
+ogUrl: https://deaflameandyarn.netlify.app/candles
+ogType: article
+favicon: /images/logo_original.webp
+galleryKey: candles
+extraScripts: |
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightbox-img');
+      const closeBtn = document.querySelector('.close');
+      const prevBtn = document.querySelector('.prev');
+      const nextBtn = document.querySelector('.next');
+      const galleryImages = document.querySelectorAll('.gallery img');
+      let currentIndex = 0;
+      galleryImages.forEach((img, index) => {
+        img.addEventListener('click', () => {
+          lightbox.style.display = 'block';
+          currentIndex = index;
+          lightboxImg.src = galleryImages[index].src;
+        });
+      });
+      closeBtn.addEventListener('click', () => { lightbox.style.display = 'none'; });
+      prevBtn.addEventListener('click', () => {
+        currentIndex = (currentIndex - 1 + galleryImages.length) % galleryImages.length;
+        lightboxImg.src = galleryImages[currentIndex].src;
+      });
+      nextBtn.addEventListener('click', () => {
+        currentIndex = (currentIndex + 1) % galleryImages.length;
+        lightboxImg.src = galleryImages[currentIndex].src;
+      });
+      lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) lightbox.style.display = 'none';
+      });
+    });
+  </script>
+---
+{% set gallery = galleries.candles %}
+{% include "partials/gallery.njk" %}

@@ -1,0 +1,49 @@
+---
+layout: layouts/page.njk
+permalink: knitted-toys.html
+navActive: knitted-toys
+headerBg: true
+title: Ръчно плетени играчки и аксесоари | DeaFlame & Yarn
+keywords: ръчно изработени свещи, плетени играчки, хендмейд подаръци, плетива на една кука, персонализирани плетива, ръчни изделия по поръчка, арт свещи
+description: Очарователни плетени играчки и аксесоари – ръчна изработка с индивидуален подход. Подходящи за подарък, декорация или детска стая.
+ogTitle: Плетени играчки и аксесоари | DeaFlame & Yarn
+ogDescription: Очарователни плетени изделия, създадени с внимание към всеки бод. Изненадай любими хора с ръчно направен подарък.
+ogImage: https://deaflameandyarn.netlify.app/images/wmremove-transformed.webp
+ogUrl: https://deaflameandyarn.netlify.app/knitted-toys
+ogType: article
+favicon: /images/logo_original.webp
+galleryKey: knitted-toys
+extraScripts: |
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightbox-img');
+      const closeBtn = document.querySelector('.close');
+      const prevBtn = document.querySelector('.prev');
+      const nextBtn = document.querySelector('.next');
+      const galleryImages = document.querySelectorAll('.gallery img');
+      let currentIndex = 0;
+      galleryImages.forEach((img, index) => {
+        img.addEventListener('click', () => {
+          lightbox.style.display = 'block';
+          currentIndex = index;
+          lightboxImg.src = galleryImages[index].src;
+        });
+      });
+      closeBtn.addEventListener('click', () => { lightbox.style.display = 'none'; });
+      prevBtn.addEventListener('click', () => {
+        currentIndex = (currentIndex - 1 + galleryImages.length) % galleryImages.length;
+        lightboxImg.src = galleryImages[currentIndex].src;
+      });
+      nextBtn.addEventListener('click', () => {
+        currentIndex = (currentIndex + 1) % galleryImages.length;
+        lightboxImg.src = galleryImages[currentIndex].src;
+      });
+      lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) lightbox.style.display = 'none';
+      });
+    });
+  </script>
+---
+{% set gallery = galleries["knitted-toys"] %}
+{% include "partials/gallery.njk" %}

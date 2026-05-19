@@ -1,0 +1,34 @@
+{% macro render(item) %}
+<div class="{{ item.col }}">
+  {% if item.title and not item.titleHidden %}
+  <h2 class="mt-5{% if item.titleClass %} {{ item.titleClass }}{% endif %}">{{ item.title }}</h2>
+  {% elif item.titleHidden %}
+  <h2 class="mt-5" style="visibility: hidden;">{{ item.title }}</h2>
+  {% endif %}
+  {% if item.variant == 'valentine' %}
+  <div class="cream_box-valentine">
+    <div class="cream_img{% if item.imgWrapperClass %} {{ item.imgWrapperClass }}{% endif %}">
+      <img alt="gallery-image" loading="lazy" src="/{{ item.src }}"{% if item.imageClass %} class="{{ item.imageClass }}"{% endif %}>
+    </div>
+  </div>
+  {% elif item.variant == 'halloween' %}
+  <div class="cream_box-halloween">
+    <div class="cream_img-halloween">
+      <img alt="gallery-image" loading="lazy" src="/{{ item.src }}">
+    </div>
+  </div>
+  {% elif item.variant == 'default' %}
+  <div class="cream_box">
+    <div class="cream_img{% if item.imgWrapperClass %} {{ item.imgWrapperClass }}{% endif %}">
+      <img alt="gallery-image" loading="lazy" src="/{{ item.src }}"{% if item.imageClass %} class="{{ item.imageClass }}"{% endif %}>
+    </div>
+  </div>
+  {% else %}
+  <div>
+    <div class="cream_img{% if item.imgWrapperClass %} {{ item.imgWrapperClass }}{% endif %}">
+      <img alt="gallery-image" loading="lazy" src="/{{ item.src }}"{% if item.imageClass %} class="{{ item.imageClass }}"{% endif %}>
+    </div>
+  </div>
+  {% endif %}
+</div>
+{% endmacro %}

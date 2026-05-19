@@ -1,0 +1,363 @@
+{
+  "pageClass": "candles-page",
+  "intro": {
+    "title": "Галерия от ръчно изработени свещи",
+    "paragraphs": [
+      "Всяка свещ разказва своя история...",
+      "Добре дошъл в нашия свят на светлина, уют и вдъхновение.",
+      "Тук можеш да разгледаш част от ръчно изработените свещи от колекциите на Dea Flame\n                  & Yarn –",
+      "всяка една сътворена с внимание към детайла, естествени материали и много\n                  любов.",
+      "📸 Разгледай нашите модели:",
+      "Потопи се в галерията и открий вдъхновение за своя дом или подарък за\n                  специален човек."
+    ],
+    "list": [
+      "🕯 ароматни свещи в стъкло",
+      "🕯 скулптурни свещи с уникален дизайн",
+      "🕯 тематични свещи за сезони и празници",
+      "🕯 свещи по поръчка"
+    ]
+  },
+  "sections": [
+    {
+      "title": "Нашите ръчно изработени свещи",
+      "rows": [
+        {
+          "marginClass": "mb-5",
+          "columns": 3,
+          "items": [
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/1.png"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/2.png"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/2ade89bd-cbd6-4b63-99a5-5dfdc322ddca.jpg"
+            }
+          ]
+        },
+        {
+          "marginClass": "mb-5",
+          "columns": 3,
+          "items": [
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/3.png"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/4.png"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/5.png"
+            }
+          ]
+        },
+        {
+          "marginClass": "mb-5",
+          "columns": 3,
+          "items": [
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/6.png"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/7.png"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/8.png"
+            }
+          ]
+        },
+        {
+          "marginClass": "mb-5",
+          "columns": 3,
+          "items": [
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/9.jpg"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/10.jpg"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/11.jpg"
+            }
+          ]
+        },
+        {
+          "marginClass": "mb-5",
+          "columns": 3,
+          "items": [
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/12.jpg"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/13.jpg"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/14.jpg"
+            }
+          ]
+        },
+        {
+          "marginClass": "mb-5",
+          "columns": 3,
+          "items": [
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/15.jpg"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/16.jpg"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/17.png"
+            }
+          ]
+        },
+        {
+          "marginClass": "mb-5",
+          "columns": 3,
+          "items": [
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/18.jpg"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/19.png"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/20.png"
+            }
+          ]
+        },
+        {
+          "marginClass": "mb-5",
+          "columns": 3,
+          "items": [
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/21.png"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/22.jpg"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/23.jpg"
+            }
+          ]
+        },
+        {
+          "marginClass": "mb-5",
+          "columns": 3,
+          "items": [
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/24.jpg"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/25.jpg"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/26.png"
+            }
+          ]
+        },
+        {
+          "marginClass": "mb-5",
+          "columns": 3,
+          "items": [
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/27.png"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/28.jpg"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/29.jpg"
+            }
+          ]
+        },
+        {
+          "marginClass": "mb-5",
+          "columns": 3,
+          "items": [
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/30.jpg"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/31.png"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/32.jpg"
+            }
+          ]
+        },
+        {
+          "marginClass": "mb-5",
+          "columns": 3,
+          "items": [
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/33.jpg"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/34.jpg"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/35.png"
+            }
+          ]
+        },
+        {
+          "marginClass": "mb-5",
+          "columns": 3,
+          "items": [
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/36.webp"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/37.webp"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/38.png"
+            }
+          ]
+        },
+        {
+          "marginClass": "mb-5",
+          "columns": 3,
+          "items": [
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/39.png"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/40.jpg"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/41.png"
+            }
+          ]
+        },
+        {
+          "marginClass": "mb-5",
+          "columns": 3,
+          "items": [
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/42.png"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/43.jpg"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/44.jpg"
+            }
+          ]
+        },
+        {
+          "marginClass": "mb-5",
+          "columns": 3,
+          "items": [
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/45.jpg"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/46.jpg"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/47.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "carousel": [
+    {
+      "title": "„Светлина с душа – декоративни свещи за всеки дом“",
+      "link": "candles.html",
+      "image": "images/img-22.webp",
+      "imageClass": "fixed-size"
+    },
+    {
+      "title": "„Свещи, които разказват истории“",
+      "link": "candles.html",
+      "image": "images/img-39.webp",
+      "imageStyle": "top: -60px;"
+    },
+    {
+      "title": "Перфектният подарък – ръчно плетени с любов",
+      "link": "knitted-toys.html",
+      "image": "images/crochet/36.webp",
+      "imageStyle": "top: -70px;"
+    },
+    {
+      "title": "Нежност, оплетена в прежда",
+      "link": "knitted-toys.html",
+      "image": "images/crochet/17.webp",
+      "imageStyle": "top: -70px;"
+    }
+  ],
+  "candlesPreview": {
+    "title": "Уют, вдъхновение и аромат в една свещ",
+    "images": [
+      "images/valentines/8.png",
+      "images/valentines/9.png",
+      "images/valentines/10.png",
+      "images/valentines/11.png",
+      "images/valentines/12.png",
+      "images/valentines/13.png",
+      "images/valentines/14.png",
+      "images/valentines/15.png",
+      "images/valentines/16.png"
+    ],
+    "moreLink": "candles.html"
+  },
+  "toysPreview": {
+    "title": "Плетени изделия с любов",
+    "images": [
+      "images/valentines/2.png",
+      "images/valentines/3.png",
+      "images/valentines/4.png",
+      "images/valentines/5.png",
+      "images/valentines/6.png",
+      "images/valentines/7.png"
+    ],
+    "moreLink": "knitted-toys.html"
+  }
+}

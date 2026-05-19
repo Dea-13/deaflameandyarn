@@ -1,0 +1,9 @@
+---
+layout: layouts/base.njk
+---
+<div class="header_section{% if headerBg %} header_bg{% endif %}">
+  <div class="container">
+    {% include "partials/nav.njk" %}
+  </div>
+</div>
+{{ content | safe }}

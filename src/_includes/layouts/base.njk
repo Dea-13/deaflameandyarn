@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  {% include "partials/head.njk" %}
+</head>
+<body>
+  {{ content | safe }}
+  {% include "partials/scripts.njk" %}
+  {% if extraScripts %}{{ extraScripts | safe }}{% endif %}
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "deaflameandyarn",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve",
+    "extract-galleries": "node scripts/extract-galleries.mjs",
+    "sync-galleries": "node scripts/sync-galleries-from-folders.mjs"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.0.0",
+    "cheerio": "^1.0.0"
+  }
+}
