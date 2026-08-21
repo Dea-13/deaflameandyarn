@@ -2,10 +2,22 @@
 <html lang="bg">
 <head>
   {% include "partials/head.njk" %}
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
 </head>
 <body>
   {{ content | safe }}
   {% include "partials/scripts.njk" %}
   {% if extraScripts %}{{ extraScripts | safe }}{% endif %}
+  <script>
+    if (window.netlifyIdentity) {
+      window.netlifyIdentity.on("init", (user) => {
+        if (!user) {
+          window.netlifyIdentity.on("login", () => {
+            document.location.href = "/admin/";
+          });
+        }
+      });
+    }
+  </script>
 </body>
 </html>

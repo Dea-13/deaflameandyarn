@@ -1,0 +1,37 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: images/candles
+public_folder: /images/candles
+
+locale: bg
+
+collections:
+  - name: candles_gallery
+    label: Свещи
+    description: Media → Upload качва снимки в images/candles/. След Publish Netlify build обновява галерията.
+    media_folder: images/candles
+    public_folder: /images/candles
+    files:
+      - name: candles_upload
+        label: Качване на снимки – Свещи
+        file: src/_data/cms/candles-upload.yml
+        fields:
+          - label: Инструкция
+            name: note
+            widget: text
+
+  - name: crochet_gallery
+    label: Плетива
+    description: Media → Upload качва снимки в images/crochet/. След Publish Netlify build обновява галерията.
+    media_folder: images/crochet
+    public_folder: /images/crochet
+    files:
+      - name: crochet_upload
+        label: Качване на снимки – Плетива
+        file: src/_data/cms/crochet-upload.yml
+        fields:
+          - label: Инструкция
+            name: note
+            widget: text

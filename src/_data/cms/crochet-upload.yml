@@ -1,0 +1,8 @@
+note: |
+  Как да качиш снимки за Плетива:
+  1. Кликни Media (горе вдясно).
+  2. Upload – файловете отиват в images/crochet/.
+  3. Publish / изчакай commit от Decap.
+  4. Netlify обновява https://deaflameandyarn.netlify.app/knitted-toys.html
+
+  Файлове с "logo" в името не влизат в галерията.

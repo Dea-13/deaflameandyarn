@@ -1,0 +1,8 @@
+note: |
+  Как да качиш снимки за Свещи:
+  1. Кликни Media (горе вдясно).
+  2. Upload – файловете отиват в images/candles/.
+  3. Publish (ако има промени) или просто затвори след upload – Decap commit-ва снимките.
+  4. Netlify автоматично пуска build и обновява https://deaflameandyarn.netlify.app/candles.html
+
+  Файлове с "logo" в името не влизат в галерията.

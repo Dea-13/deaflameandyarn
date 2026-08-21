@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "eleventy",
+    "build": "npm run sync-galleries && eleventy",
     "start": "eleventy --serve",
     "extract-galleries": "node scripts/extract-galleries.mjs",
     "sync-galleries": "node scripts/sync-galleries-from-folders.mjs"

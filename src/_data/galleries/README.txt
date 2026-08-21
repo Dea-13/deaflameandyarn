@@ -1,14 +1,38 @@
 Галерии – как се обновяват снимките
 ===================================
 
-Свещи:  сложи файлове в images/candles/
-Плетива: сложи файлове в images/crochet/
+Два начина (без база данни). Netlify deploy остава при commit/push.
 
-След това в терминал:
+------------------------------------------------
+A) Decap CMS (upload в браузъра) – препоръчително
+------------------------------------------------
+1. Отвори: https://deaflameandyarn.netlify.app/admin/
+2. Влез (Netlify Identity – виж ADMIN.md за еднократна настройка)
+3. Избери „Свещи“ или „Плетива“
+4. Media (горе вдясно) → Upload
+5. Publish / изчакай commit → Netlify build обновява сайта
 
-  npm run sync-galleries
-  npm run build
+Свещи  → images/candles/
+Плетива → images/crochet/
 
-(sync-galleries презаписва JSON от папките; build обновява _site за WAMP/Netlify)
+Build автоматично пуска sync-galleries, после Eleventy.
 
-WAMP: рефреш с Ctrl+F5 ако още виждаш стари снимки в браузъра.
+------------------------------------------------
+B) През чат с Cursor агента
+------------------------------------------------
+1. Прати снимките + кажи „качи в candles“ или „качи в crochet“
+2. Агентът ги слага в папката, пуска sync + build
+3. Commit/push – само ако изрично поискаш
+
+------------------------------------------------
+C) Ръчно (папки + команди)
+------------------------------------------------
+1. Сложи файлове в images/candles/ или images/crochet/
+2. npm run build
+   (включва sync-galleries + eleventy)
+3. Commit + push → Netlify
+
+Локален преглед: npm start → http://localhost:8080/
+Админ локално: production URL /admin/ е по-надежден (Git Gateway).
+
+Файлове с „logo“ в името не влизат в галерията.
