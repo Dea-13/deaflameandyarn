@@ -1,30 +1,49 @@
 {
-  "carousel": [
-    {
-      "title": "„Светлина с душа – декоративни свещи за всеки дом“",
-      "link": "candles.html",
-      "image": "images/img-22.webp",
-      "imageClass": "fixed-size"
+  "hero": {
+    "title": "DeaFlame & Yarn",
+    "lead": "Ръчно изработени свещи и плетива — уют, аромат и топлина в едно ателие.",
+    "image": "images/candles/61-tropical-cocktail-candles-banner.webp",
+    "imageAlt": "Ръчно изработени тропически свещи коктейли",
+    "ctas": [
+      { "label": "Свещи", "href": "candles.html", "primary": true },
+      { "label": "Плетива", "href": "knitted-toys.html", "primary": false }
+    ]
+  },
+  "bridge": "Две страсти. Едно ателие.",
+  "stories": {
+    "candles": {
+      "title": "Магията на ръчно изработените свещи",
+      "lead": "Уют, красота и аромат — създадени с ръце, не с машина.",
+      "body": [
+        "В ателието правим свещи с натурален восък и фини аромати. Всяка форма е различна — за дома, за подарък или за специален повод.",
+        "От скулптурни фигури до ароматни композиции: избираш настроението, ние го отливаме в восък."
+      ],
+      "tags": ["Натурален восък", "Аромати", "Уникален дизайн"],
+      "cta": "Разгледай свещите",
+      "ctaHref": "candles.html",
+      "images": [
+        "images/candles/opt/60-tropical-cocktail-candles-2.webp",
+        "images/candles/opt/48-mojito-gel-candle.webp",
+        "images/candles/opt/52-pink-shell-starfish-candle.webp"
+      ]
     },
-    {
-      "title": "„Свещи, които разказват истории“",
-      "link": "candles.html",
-      "image": "images/img-39.webp",
-      "imageStyle": "top: -60px;"
-    },
-    {
-      "title": "Перфектният подарък – ръчно плетени с любов",
-      "link": "knitted-toys.html",
-      "image": "images/crochet/36.webp",
-      "imageStyle": "top: -70px;"
-    },
-    {
-      "title": "Нежност, оплетена в прежда",
-      "link": "knitted-toys.html",
-      "image": "images/crochet/17.webp",
-      "imageStyle": "top: -70px;"
+    "toys": {
+      "title": "Ръчно плетени изделия с характер",
+      "lead": "Меки прежди, внимание към детайла и малки приятели за големи усмивки.",
+      "body": [
+        "От амигуруми животинки до чанти и сезонни колекции — всяко изделие е плетено на ръка.",
+        "Може да се персонализира по цвят, размер или повод — за подарък, който се помни."
+      ],
+      "tags": ["Амигуруми", "По поръчка", "Подаръци"],
+      "cta": "Разгледай плетивата",
+      "ctaHref": "knitted-toys.html",
+      "images": [
+        "images/crochet/opt/48-white-shell-bag-hanging.webp",
+        "images/crochet/opt/32.webp",
+        "images/crochet/opt/46-white-shell-bag-beach.webp"
+      ]
     }
-  ],
+  },
   "candlesPreview": {
     "title": "Уют, вдъхновение и аромат в една свещ",
     "images": [

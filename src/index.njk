@@ -16,125 +16,96 @@ favicon: /images/mini-logo.webp
   <div class="container">
     {% include "partials/nav.njk" %}
   </div>
-  <div class="banner_section layout_padding">
+  <section class="home-hero">
     <div class="container">
-      <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
-        <ol class="carousel-indicators">
-          {% for slide in home.carousel %}
-          <li data-target="#carouselExampleIndicators" data-slide-to="{{ loop.index0 }}" class="{% if loop.first %}active {% endif %}dot"></li>
-          {% endfor %}
-        </ol>
-        <div class="carousel-inner" style="min-height: 490px;">
-          {% for slide in home.carousel %}
-          <div class="carousel-item{% if loop.first %} active{% endif %}">
-            <div class="row">
-              <div class="col-sm-6">
-                <h1 class="banner_taital">{{ slide.title }}</h1>
-                <p></p>
-                <div class="started_text"><a href="/{{ slide.link }}">Разгледайте</a></div>
-              </div>
-              <div class="col-sm-6">
-                <div class="banner_img{% if slide.imageClass %} {{ slide.imageClass }}{% endif %}">
-                  <img alt="gallery-image" loading="lazy" src="/{{ slide.image }}"{% if slide.imageStyle %} style="{{ slide.imageStyle }}"{% endif %}>
-                </div>
-              </div>
-            </div>
+      <div class="home-hero__grid">
+        <div class="home-hero__copy">
+          <h1 class="home-hero__title">{{ home.hero.title }}</h1>
+          <p class="home-hero__lead">{{ home.hero.lead }}</p>
+          <div class="home-hero__actions">
+            {% for cta in home.hero.ctas %}
+            <a class="home-hero__cta{% if cta.primary %} home-hero__cta--primary{% else %} home-hero__cta--ghost{% endif %}" href="/{{ cta.href }}">{{ cta.label }}</a>
+            {% endfor %}
           </div>
-          {% endfor %}
+        </div>
+        <div class="home-hero__media">
+          <img src="/{{ home.hero.image }}" alt="{{ home.hero.imageAlt }}" width="640" height="480" decoding="async">
         </div>
       </div>
     </div>
+  </section>
+</div>
+
+<div class="home-bridge" role="presentation">
+  <div class="home-bridge__inner">
+    <span class="home-bridge__line" aria-hidden="true"></span>
+    <p class="home-bridge__text">{{ home.bridge }}</p>
+    <span class="home-bridge__line" aria-hidden="true"></span>
   </div>
 </div>
 
-<div class="about_section layout_padding">
+<section class="home-story home-story--candles">
   <div class="container">
-    <div class="row">
-      <div class="col-md-6">
-        <div class="about_img"><img alt="gallery-image" loading="lazy" src="/images/candle-home.png"></div>
+    <div class="home-story__grid">
+      <div class="home-story__collage" aria-hidden="true">
+        <figure class="home-story__shot home-story__shot--hero">
+          <img src="/{{ home.stories.candles.images[0] }}" alt="" loading="lazy" decoding="async">
+        </figure>
+        <figure class="home-story__shot home-story__shot--a">
+          <img src="/{{ home.stories.candles.images[1] }}" alt="" loading="lazy" decoding="async">
+        </figure>
+        <figure class="home-story__shot home-story__shot--b">
+          <img src="/{{ home.stories.candles.images[2] }}" alt="" loading="lazy" decoding="async">
+        </figure>
       </div>
-      <div class="col-md-6">
-        <h1 class="about_taital">Магията на ръчно изработените свещи</h1>
-        <p class="about_text">✨ Добре дошли в света на ръчните декоративни свещи ✨</p>
-        <p class="about_text"> Уют. Красота. Аромат.</p>
-        <p class="about_text">В нашето ателие създаваме не просто свещи – създаваме настроение. Всяка свещ е ръчно изработена с внимание към детайла, с любов към естествените материали и вдъхновение от природата и сезоните.</p>
-        <p class="about_text">🌿 100% натурален восък</p>
-        <p class="about_text">🌸 Фини аромати от етерични масла</p>
-        <p class="about_text">🕯 Уникален дизайн – всяка свещ е различна</p>
-        <p class="about_text">Независимо дали търсиш нежен акцент за дома си, романтичен подарък или специална декорация за събитие – тук ще откриеш вдъхновение. Разгледай нашата колекция и открий свещта, която носи твоята светлина.</p>
-        <p class="about_text">👉 Ръчно изработено. С грижа за теб и природата.</p>
+      <div class="home-story__copy">
+        <h2 class="home-story__title">{{ home.stories.candles.title }}</h2>
+        <p class="home-story__lead">{{ home.stories.candles.lead }}</p>
+        {% for paragraph in home.stories.candles.body %}
+        <p class="home-story__text">{{ paragraph }}</p>
+        {% endfor %}
+        <ul class="home-story__tags">
+          {% for tag in home.stories.candles.tags %}
+          <li>{{ tag }}</li>
+          {% endfor %}
+        </ul>
+        <a class="home-story__cta" href="/{{ home.stories.candles.ctaHref }}">{{ home.stories.candles.cta }}</a>
       </div>
     </div>
   </div>
-</div>
+</section>
+
+<section class="home-story home-story--toys">
+  <div class="container">
+    <div class="home-story__grid home-story__grid--flip">
+      <div class="home-story__copy">
+        <h2 class="home-story__title">{{ home.stories.toys.title }}</h2>
+        <p class="home-story__lead">{{ home.stories.toys.lead }}</p>
+        {% for paragraph in home.stories.toys.body %}
+        <p class="home-story__text">{{ paragraph }}</p>
+        {% endfor %}
+        <ul class="home-story__tags">
+          {% for tag in home.stories.toys.tags %}
+          <li>{{ tag }}</li>
+          {% endfor %}
+        </ul>
+        <a class="home-story__cta" href="/{{ home.stories.toys.ctaHref }}">{{ home.stories.toys.cta }}</a>
+      </div>
+      <div class="home-story__collage" aria-hidden="true">
+        <figure class="home-story__shot home-story__shot--hero">
+          <img src="/{{ home.stories.toys.images[0] }}" alt="" loading="lazy" decoding="async">
+        </figure>
+        <figure class="home-story__shot home-story__shot--a">
+          <img src="/{{ home.stories.toys.images[1] }}" alt="" loading="lazy" decoding="async">
+        </figure>
+        <figure class="home-story__shot home-story__shot--b">
+          <img src="/{{ home.stories.toys.images[2] }}" alt="" loading="lazy" decoding="async">
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
 
 {#
-Преглед свещи – „Уют, вдъхновение и аромат в една свещ“
-<div class="cream_section layout_padding home-page">
-  <div class="container">
-    <div class="row">
-      <div class="col-md-12">
-        <h1 class="cream_taital main-cream-page">{{ home.candlesPreview.title }}</h1>
-      </div>
-    </div>
-    {% for row in home.candlesPreview.images | chunk(3) %}
-    <div class="cream_section_2">
-      <div class="row">
-        {% for src in row %}
-        <div class="col-md-4">
-          <div class="cream_box">
-            <div class="cream_img"><img alt="gallery-image" loading="lazy" src="/{{ src }}"></div>
-          </div>
-        </div>
-        {% endfor %}
-      </div>
-    </div>
-    {% endfor %}
-    <div class="seemore_bt"><a href="/{{ home.candlesPreview.moreLink }}">Вижте още</a></div>
-  </div>
-</div>
-#}
-
-<div class="about_section layout_padding home-page">
-  <div class="container">
-    <div class="row">
-      <div class="col-md-6">
-        <div class="about_img"><img alt="gallery-image" loading="lazy" src="/images/crochet-home.png"></div>
-      </div>
-      <div class="col-md-6">
-        <h1 class="about_taital">Ръчно плетени играчки, вдъхновени от детството</h1>
-        <p class="about_text">Създаваме уникални плетени приятели с много любов и внимание към всеки детайл.</p>
-        <p class="about_text">Всяка играчка е изработена ръчно с естествени материали –</p>
-        <p class="about_text">безопасна, нежна и готова да зарадва малки и големи сърца.</p>
-        <p class="about_text">👉 Ръчно изработено. С грижа за теб и природата.</p>
-      </div>
-    </div>
-  </div>
-</div>
-
-{#
-Преглед плетива – „Плетени изделия с любов“
-<div class="cream_section layout_padding home-page">
-  <div class="container">
-    <div class="row">
-      <div class="col-md-12">
-        <h1 class="cream_taital main-cream-page">{{ home.toysPreview.title }}</h1>
-      </div>
-    </div>
-    {% for row in home.toysPreview.images | chunk(3) %}
-    <div class="cream_section_2">
-      <div class="row">
-        {% for src in row %}
-        <div class="col-md-4">
-          <div class="cream_box">
-            <div class="cream_img"><img alt="gallery-image" loading="lazy" src="/{{ src }}"></div>
-          </div>
-        </div>
-        {% endfor %}
-      </div>
-    </div>
-    {% endfor %}
-    <div class="seemore_bt"><a href="/{{ home.toysPreview.moreLink }}">Вижте още</a></div>
-  </div>
-</div>
+Преглед свещи / плетива (стари блокове) — заменени от home-story
 #}

@@ -3,36 +3,35 @@
 
 Два начина (без база данни). Netlify deploy остава при commit/push.
 
-------------------------------------------------
-A) Decap CMS (upload в браузъра) – препоръчително
-------------------------------------------------
-1. Отвори: https://deaflameandyarn.netlify.app/admin/
-2. Влез (Netlify Identity – виж ADMIN.md за еднократна настройка)
-3. Избери „Свещи“ или „Плетива“
-4. Media (горе вдясно) → Upload
-5. Publish / изчакай commit → Netlify build обновява сайта
+Build автоматично:
+  1) optimize-images  → WebP в images/{folder}/opt/
+  2) sync-galleries   → JSON
+  3) eleventy         → _site/
 
-Свещи  → images/candles/
-Плетива → images/crochet/
-
-Build автоматично пуска sync-galleries, после Eleventy.
+------------------------------------------------
+A) Decap CMS (upload в браузъра)
+------------------------------------------------
+1. https://deaflameandyarn.netlify.app/admin/
+2. Свещи / Плетива → Media → Upload (оригинали в images/candles или crochet)
+3. Publish → Netlify build оптимизира и обновява галерията
 
 ------------------------------------------------
 B) През чат с Cursor агента
 ------------------------------------------------
-1. Прати снимките + кажи „качи в candles“ или „качи в crochet“
-2. Агентът ги слага в папката, пуска sync + build
-3. Commit/push – само ако изрично поискаш
+Прати снимките + „качи в candles/crochet“ → агентът слага файловете.
+Commit само ако поискаш. След build се създават opt/*.webp.
 
 ------------------------------------------------
-C) Ръчно (папки + команди)
+C) Ръчно
 ------------------------------------------------
-1. Сложи файлове в images/candles/ или images/crochet/
+1. Сложи оригинали в images/candles/ или images/crochet/
 2. npm run build
-   (включва sync-galleries + eleventy)
-3. Commit + push → Netlify
+   (optimize + sync + eleventy)
 
 Локален преглед: npm start → http://localhost:8080/
-Админ локално: production URL /admin/ е по-надежден (Git Gateway).
 
+Оптимизация само:
+  npm run optimize-images
+
+Галерията ползва леки WebP (~900px). Lightbox ползва *.full.webp (~1600px).
 Файлове с „logo“ в името не влизат в галерията.

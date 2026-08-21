@@ -22,22 +22,23 @@ extraScripts: |
       const prevBtn = document.querySelector('.prev');
       const nextBtn = document.querySelector('.next');
       const galleryImages = document.querySelectorAll('.gallery img');
+      const fullSrc = (img) => img.getAttribute('data-full') || img.src;
       let currentIndex = 0;
       galleryImages.forEach((img, index) => {
         img.addEventListener('click', () => {
           lightbox.style.display = 'block';
           currentIndex = index;
-          lightboxImg.src = galleryImages[index].src;
+          lightboxImg.src = fullSrc(galleryImages[index]);
         });
       });
       closeBtn.addEventListener('click', () => { lightbox.style.display = 'none'; });
       prevBtn.addEventListener('click', () => {
         currentIndex = (currentIndex - 1 + galleryImages.length) % galleryImages.length;
-        lightboxImg.src = galleryImages[currentIndex].src;
+        lightboxImg.src = fullSrc(galleryImages[currentIndex]);
       });
       nextBtn.addEventListener('click', () => {
         currentIndex = (currentIndex + 1) % galleryImages.length;
-        lightboxImg.src = galleryImages[currentIndex].src;
+        lightboxImg.src = fullSrc(galleryImages[currentIndex]);
       });
       lightbox.addEventListener('click', (e) => {
         if (e.target === lightbox) lightbox.style.display = 'none';

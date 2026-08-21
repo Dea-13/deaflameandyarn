@@ -1,40 +1,66 @@
 # Админ панел (Decap CMS) – настройка в Netlify
 
-След deploy на този код админът е на:
+Админ URL: **https://deaflameandyarn.netlify.app/admin/**
 
-**https://deaflameandyarn.netlify.app/admin/**
+## Важно
 
-Преди първо влизане направи еднократно в [Netlify Dashboard](https://app.netlify.com/):
+**Git Gateway (стъпка 2) се вижда едва след като включиш Identity (стъпка 1).**  
+Ако още не си натиснала **Enable Identity**, менюто Services / Git Gateway няма да се появи.
 
-## 1. Identity
+В новия Netlify UI имената са:
+- **Project configuration** (или Site configuration) – настройки на сайта
+- не общият Team overview
 
-1. Site configuration → **Identity** → **Enable Identity**
-2. Registration preferences → **Invite only** (препоръчително)
-3. Invite users → покани своя email
+## 1. Enable Identity (задължително първо)
 
-## 2. Git Gateway
+1. Влез в [app.netlify.com](https://app.netlify.com/)
+2. Отвори сайта **deaflameandyarn** (кликни върху проекта)
+3. Вляво: **Project configuration** (или **Site configuration** / иконка зъбно колело)
+4. В лявото подменю потърси **Identity**
+5. Натисни **Enable Identity**
 
-1. Identity → Services → **Git Gateway** → **Enable Git Gateway**
-2. Оставя ролите празни (всеки логнат потребител може да публикува), освен ако искаш роля `admin`
+Ако не виждаш Identity:
+- Увери се, че си вътре в **конкретния сайт**, не в Team settings
+- Потърси в search на dashboard: `Identity`
+- Direct link (замени SITE_ID ако трябва): Site → Configuration → Identity
 
-## 3. Първо отваряне на /admin
+След Enable Identity:
 
-1. Отвори `/admin/`
-2. Ако Decap покаже бутон за Identity / Git Gateway – потвърди
-3. Accept invite от email → задай парола → влез
+1. **Registration** → **Invite only**
+2. **Invite users** → въведи своя email → Accept от имейла
 
-## Upload
+## 2. Enable Git Gateway (след Identity)
 
-1. Колекция **Свещи** или **Плетива**
-2. **Media** → Upload
-3. Снимките отиват в `images/candles/` или `images/crochet/`
-4. Commit от Decap → Netlify `npm run build` (sync + Eleventy) → сайтът се обновява
+Път според [документацията на Netlify](https://docs.netlify.com/manage/security/secure-access-to-sites/git-gateway/):
 
-## Качване през чат (алтернатива)
+**Project configuration → Identity → Services → Git Gateway → Enable Git Gateway**
 
-Прати снимките в Cursor и кажи в коя папка. Агентът ги слага и sync-ва; commit само по твое поискване.
+Стъпки:
+
+1. Пак **Project configuration → Identity**
+2. Скрол надолу до секция **Services**
+3. Намери **Git Gateway**
+4. **Enable Git Gateway**
+
+Ако няма секция Services:
+- Презареди страницата след Enable Identity
+- Identity трябва да е **Enabled** (не само отворена страницата)
+- Опитай: Identity → таб/линк **Services** в подменюто
+
+Забележка: Git Gateway е **deprecated** за нови проекти, но още работи за Decap. Ако Netlify изобщо не показва Identity/Git Gateway за акаунта ти, кажи – ще минем на качване през чат + git (без /admin).
+
+## 3. Вход в /admin
+
+1. https://deaflameandyarn.netlify.app/admin/
+2. Login с email от invite
+3. Колекция **Свещи** или **Плетива** → **Media** → Upload
+
+## Качване през чат (без Netlify Identity)
+
+Прати снимките в Cursor + „качи в candles/crochet“.  
+Агентът ги слага в папката и sync-ва; commit само ако поискаш.
 
 ## Локално
 
-`npm start` → сайт на http://localhost:8080/  
-Админът с Git Gateway работи най-добре на production URL (`/admin/`), не през localhost.
+`npm start` → http://localhost:8080/  
+Админът с Git Gateway работи най-добре на production `/admin/`.

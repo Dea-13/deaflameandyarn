@@ -1,24 +1,19 @@
 {
   "pageClass": "toys-page",
   "intro": {
-    "title": "Галерия от ръчно плетени изделия",
+    "title": "Ръчно плетени изделия",
     "paragraphs": [
-      "Добре дошли в нашата вълшебна галерия, където преждата оживява!",
-      "Всяка играчка, която ще видите тук, е ръчно изработена с много любов, внимание към детайла и усмивка в сърцето.",
-      "Използваме висококачествени, меки прежди и безопасни материали, подходящи за бебета и деца. Вдъхновени от японската техника амигуруми, създаваме не просто играчки, а малки приятели с характер.",
-      "🎀 В галерията ще откриете:",
-      "Насладете се на нашите творения и изберете своя нов пухкав приятел – или направете подарък, който никога няма да бъде забравен. 💝"
+      "Меки прежди, внимание към детайла и малки приятели с характер."
     ],
     "list": [
-      "🎀 Плетени животинки – зайчета, мечета, котенца и други сладури",
-      "🎀 Играчки по поръчка – с име, любими цветове или аксесоари",
-      "🎀 Декоративни фигурки и ключодържатели",
-      "🎀 Тематични колекции за празници и специални поводи"
+      "Амигуруми",
+      "По поръчка",
+      "Подаръци"
     ]
   },
   "sections": [
     {
-      "title": "Нашите ръчно плетени изделия",
+      "title": "",
       "rows": [
         {
           "marginClass": "mb-5",
@@ -27,17 +22,20 @@
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/1.png"
+              "src": "images/crochet/opt/1.webp",
+              "full": "images/crochet/opt/1.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/2.png"
+              "src": "images/crochet/opt/2.webp",
+              "full": "images/crochet/opt/2.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/4.png"
+              "src": "images/crochet/opt/4.webp",
+              "full": "images/crochet/opt/4.full.webp"
             }
           ]
         },
@@ -48,17 +46,20 @@
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/5.png"
+              "src": "images/crochet/opt/5.webp",
+              "full": "images/crochet/opt/5.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/6.jpg"
+              "src": "images/crochet/opt/6.webp",
+              "full": "images/crochet/opt/6.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/7.jpg"
+              "src": "images/crochet/opt/7.webp",
+              "full": "images/crochet/opt/7.full.webp"
             }
           ]
         },
@@ -69,17 +70,20 @@
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/8.jpg"
+              "src": "images/crochet/opt/8.webp",
+              "full": "images/crochet/opt/8.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/9.jpg"
+              "src": "images/crochet/opt/9.webp",
+              "full": "images/crochet/opt/9.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/10.jpg"
+              "src": "images/crochet/opt/10.webp",
+              "full": "images/crochet/opt/10.full.webp"
             }
           ]
         },
@@ -90,17 +94,20 @@
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/11.jpg"
+              "src": "images/crochet/opt/11.webp",
+              "full": "images/crochet/opt/11.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/12.jpg"
+              "src": "images/crochet/opt/12.webp",
+              "full": "images/crochet/opt/12.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/13.webp"
+              "src": "images/crochet/opt/13.webp",
+              "full": "images/crochet/opt/13.full.webp"
             }
           ]
         },
@@ -111,17 +118,20 @@
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/14.webp"
+              "src": "images/crochet/opt/14.webp",
+              "full": "images/crochet/opt/14.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/15.webp"
+              "src": "images/crochet/opt/15.webp",
+              "full": "images/crochet/opt/15.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/16.webp"
+              "src": "images/crochet/opt/16.webp",
+              "full": "images/crochet/opt/16.full.webp"
             }
           ]
         },
@@ -132,17 +142,20 @@
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/17.webp"
+              "src": "images/crochet/opt/17.webp",
+              "full": "images/crochet/opt/17.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/18.webp"
+              "src": "images/crochet/opt/18.webp",
+              "full": "images/crochet/opt/18.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/19.webp"
+              "src": "images/crochet/opt/19.webp",
+              "full": "images/crochet/opt/19.full.webp"
             }
           ]
         },
@@ -153,17 +166,20 @@
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/20.webp"
+              "src": "images/crochet/opt/20.webp",
+              "full": "images/crochet/opt/20.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/21.webp"
+              "src": "images/crochet/opt/21.webp",
+              "full": "images/crochet/opt/21.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/22.webp"
+              "src": "images/crochet/opt/22.webp",
+              "full": "images/crochet/opt/22.full.webp"
             }
           ]
         },
@@ -174,17 +190,20 @@
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/23.webp"
+              "src": "images/crochet/opt/23.webp",
+              "full": "images/crochet/opt/23.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/24.webp"
+              "src": "images/crochet/opt/24.webp",
+              "full": "images/crochet/opt/24.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/25.webp"
+              "src": "images/crochet/opt/25.webp",
+              "full": "images/crochet/opt/25.full.webp"
             }
           ]
         },
@@ -195,17 +214,20 @@
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/26.webp"
+              "src": "images/crochet/opt/26.webp",
+              "full": "images/crochet/opt/26.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/27.webp"
+              "src": "images/crochet/opt/27.webp",
+              "full": "images/crochet/opt/27.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/28.webp"
+              "src": "images/crochet/opt/28.webp",
+              "full": "images/crochet/opt/28.full.webp"
             }
           ]
         },
@@ -216,17 +238,20 @@
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/29.webp"
+              "src": "images/crochet/opt/29.webp",
+              "full": "images/crochet/opt/29.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/30.webp"
+              "src": "images/crochet/opt/30.webp",
+              "full": "images/crochet/opt/30.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/31.jpg"
+              "src": "images/crochet/opt/31.webp",
+              "full": "images/crochet/opt/31.full.webp"
             }
           ]
         },
@@ -237,17 +262,20 @@
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/32.png"
+              "src": "images/crochet/opt/32.webp",
+              "full": "images/crochet/opt/32.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/33.jpg"
+              "src": "images/crochet/opt/33.webp",
+              "full": "images/crochet/opt/33.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/34.jpg"
+              "src": "images/crochet/opt/34.webp",
+              "full": "images/crochet/opt/34.full.webp"
             }
           ]
         },
@@ -258,17 +286,20 @@
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/35.webp"
+              "src": "images/crochet/opt/35.webp",
+              "full": "images/crochet/opt/35.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/37.jpg"
+              "src": "images/crochet/opt/37.webp",
+              "full": "images/crochet/opt/37.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/38.jpg"
+              "src": "images/crochet/opt/38.webp",
+              "full": "images/crochet/opt/38.full.webp"
             }
           ]
         },
@@ -279,17 +310,20 @@
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/39.jpg"
+              "src": "images/crochet/opt/39.webp",
+              "full": "images/crochet/opt/39.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/40.jpg"
+              "src": "images/crochet/opt/40.webp",
+              "full": "images/crochet/opt/40.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/41.jpg"
+              "src": "images/crochet/opt/41.webp",
+              "full": "images/crochet/opt/41.full.webp"
             }
           ]
         },
@@ -300,17 +334,92 @@
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/42.jpg"
+              "src": "images/crochet/opt/42.webp",
+              "full": "images/crochet/opt/42.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/43.jpg"
+              "src": "images/crochet/opt/43.webp",
+              "full": "images/crochet/opt/43.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/crochet/44.jpg"
+              "src": "images/crochet/opt/44.webp",
+              "full": "images/crochet/opt/44.full.webp"
+            }
+          ]
+        },
+        {
+          "marginClass": "mb-5",
+          "columns": 3,
+          "items": [
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/crochet/opt/45-pink-shell-pearl-bag.webp",
+              "full": "images/crochet/opt/45-pink-shell-pearl-bag.full.webp"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/crochet/opt/46-white-shell-bag-beach.webp",
+              "full": "images/crochet/opt/46-white-shell-bag-beach.full.webp"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/crochet/opt/47-white-shell-bag-marble.webp",
+              "full": "images/crochet/opt/47-white-shell-bag-marble.full.webp"
+            }
+          ]
+        },
+        {
+          "marginClass": "mb-5",
+          "columns": 3,
+          "items": [
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/crochet/opt/48-white-shell-bag-hanging.webp",
+              "full": "images/crochet/opt/48-white-shell-bag-hanging.full.webp"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/crochet/opt/49-white-shell-bag-pier.webp",
+              "full": "images/crochet/opt/49-white-shell-bag-pier.full.webp"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/crochet/opt/50-white-shell-bag-coast.webp",
+              "full": "images/crochet/opt/50-white-shell-bag-coast.full.webp"
+            }
+          ]
+        },
+        {
+          "marginClass": "mb-5",
+          "columns": 3,
+          "items": [
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/crochet/opt/51-white-shell-bag-pearls.webp",
+              "full": "images/crochet/opt/51-white-shell-bag-pearls.full.webp"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/crochet/opt/52-white-shell-bag-ocean.webp",
+              "full": "images/crochet/opt/52-white-shell-bag-ocean.full.webp"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/crochet/opt/52-white-shell-bag-ocean.webp",
+              "full": "images/crochet/opt/52-white-shell-bag-ocean.full.webp"
             }
           ]
         }

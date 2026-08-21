@@ -1,17 +1,17 @@
 {% from "partials/gallery-item.njk" import render as renderItem %}
 
-<div class="cream_section layout_padding {{ gallery.pageClass }} gallery">
+<div class="cream_section layout_padding {{ gallery.pageClass }} gallery gallery--mosaic">
   <div class="container">
     <div class="row">
-      <div class="col-md-12">
+      <div class="col-md-12 gallery-intro">
         <h1 class="cream_taital">{{ gallery.intro.title }}</h1>
-        {% for paragraph in gallery.intro.paragraphs %}
-        <p class="cream_text{% if loop.last and gallery.intro.list.length %} mb-4{% endif %}{% if loop.last and not gallery.intro.list.length %} mt-4{% endif %}">{{ paragraph }}</p>
-        {% endfor %}
+        {% if gallery.intro.paragraphs and gallery.intro.paragraphs.length %}
+        <p class="gallery-intro__lead">{{ gallery.intro.paragraphs[0] }}</p>
+        {% endif %}
         {% if gallery.intro.list.length %}
-        <ul class="d-inline-grid">
+        <ul class="gallery-intro__tags">
           {% for item in gallery.intro.list %}
-          <li class="cream_text-li">{{ item }}</li>
+          <li>{{ item }}</li>
           {% endfor %}
         </ul>
         {% endif %}
@@ -19,19 +19,23 @@
     </div>
 
     {% for section in gallery.sections %}
-    <h2 class="mt-5{% if section.titleClass %} {{ section.titleClass }}{% endif %}">{{ section.title }}</h2>
-    {% if section.description %}
-    <p>{{ section.description }}</p>
+    {% if section.title %}
+    <h2 class="mt-5 gallery-section-title{% if section.titleClass %} {{ section.titleClass }}{% endif %}">{{ section.title }}</h2>
     {% endif %}
-    {% for row in section.rows %}
-    <div class="cream_section_2 {{ row.marginClass }}">
-      <div class="row">
+    {% if section.description %}
+    <p class="gallery-section-desc">{{ section.description }}</p>
+    {% endif %}
+    <div class="gallery-mosaic">
+      {% for row in section.rows %}
         {% for item in row.items %}
-        {{ renderItem(item) }}
+        <figure class="gallery-mosaic__item">
+          <button type="button" class="gallery-mosaic__frame" aria-label="Отвори снимка">
+            <img alt="gallery-image" loading="lazy" decoding="async" src="/{{ item.src }}" data-full="/{{ item.full or item.src }}">
+          </button>
+        </figure>
         {% endfor %}
-      </div>
+      {% endfor %}
     </div>
-    {% endfor %}
     {% endfor %}
 
     <div id="lightbox" class="lightbox">

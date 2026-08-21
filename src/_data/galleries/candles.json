@@ -1,25 +1,19 @@
 {
   "pageClass": "candles-page",
   "intro": {
-    "title": "Галерия от ръчно изработени свещи",
+    "title": "Ръчно изработени свещи",
     "paragraphs": [
-      "Всяка свещ разказва своя история...",
-      "Добре дошъл в нашия свят на светлина, уют и вдъхновение.",
-      "Тук можеш да разгледаш част от ръчно изработените свещи от колекциите на Dea Flame\n                  & Yarn –",
-      "всяка една сътворена с внимание към детайла, естествени материали и много\n                  любов.",
-      "📸 Разгледай нашите модели:",
-      "Потопи се в галерията и открий вдъхновение за своя дом или подарък за\n                  специален човек."
+      "Уникални форми, натурални материали и внимание към всеки детайл."
     ],
     "list": [
-      "🕯 ароматни свещи в стъкло",
-      "🕯 скулптурни свещи с уникален дизайн",
-      "🕯 тематични свещи за сезони и празници",
-      "🕯 свещи по поръчка"
+      "Ароматни",
+      "Скулптурни",
+      "По поръчка"
     ]
   },
   "sections": [
     {
-      "title": "Нашите ръчно изработени свещи",
+      "title": "",
       "rows": [
         {
           "marginClass": "mb-5",
@@ -28,17 +22,20 @@
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/1.png"
+              "src": "images/candles/opt/1.webp",
+              "full": "images/candles/opt/1.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/2.png"
+              "src": "images/candles/opt/2.webp",
+              "full": "images/candles/opt/2.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/2ade89bd-cbd6-4b63-99a5-5dfdc322ddca.jpg"
+              "src": "images/candles/opt/2ade89bd-cbd6-4b63-99a5-5dfdc322ddca.webp",
+              "full": "images/candles/opt/2ade89bd-cbd6-4b63-99a5-5dfdc322ddca.full.webp"
             }
           ]
         },
@@ -49,17 +46,20 @@
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/3.png"
+              "src": "images/candles/opt/3.webp",
+              "full": "images/candles/opt/3.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/4.png"
+              "src": "images/candles/opt/4.webp",
+              "full": "images/candles/opt/4.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/5.png"
+              "src": "images/candles/opt/5.webp",
+              "full": "images/candles/opt/5.full.webp"
             }
           ]
         },
@@ -70,17 +70,20 @@
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/6.png"
+              "src": "images/candles/opt/6.webp",
+              "full": "images/candles/opt/6.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/7.png"
+              "src": "images/candles/opt/7.webp",
+              "full": "images/candles/opt/7.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/8.png"
+              "src": "images/candles/opt/8.webp",
+              "full": "images/candles/opt/8.full.webp"
             }
           ]
         },
@@ -91,17 +94,20 @@
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/9.jpg"
+              "src": "images/candles/opt/9.webp",
+              "full": "images/candles/opt/9.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/10.jpg"
+              "src": "images/candles/opt/10.webp",
+              "full": "images/candles/opt/10.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/11.jpg"
+              "src": "images/candles/opt/11.webp",
+              "full": "images/candles/opt/11.full.webp"
             }
           ]
         },
@@ -112,17 +118,20 @@
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/12.jpg"
+              "src": "images/candles/opt/12.webp",
+              "full": "images/candles/opt/12.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/13.jpg"
+              "src": "images/candles/opt/13.webp",
+              "full": "images/candles/opt/13.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/14.jpg"
+              "src": "images/candles/opt/14.webp",
+              "full": "images/candles/opt/14.full.webp"
             }
           ]
         },
@@ -133,17 +142,20 @@
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/15.jpg"
+              "src": "images/candles/opt/15.webp",
+              "full": "images/candles/opt/15.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/16.jpg"
+              "src": "images/candles/opt/16.webp",
+              "full": "images/candles/opt/16.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/17.png"
+              "src": "images/candles/opt/17.webp",
+              "full": "images/candles/opt/17.full.webp"
             }
           ]
         },
@@ -154,17 +166,20 @@
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/18.jpg"
+              "src": "images/candles/opt/18.webp",
+              "full": "images/candles/opt/18.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/19.png"
+              "src": "images/candles/opt/19.webp",
+              "full": "images/candles/opt/19.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/20.png"
+              "src": "images/candles/opt/20.webp",
+              "full": "images/candles/opt/20.full.webp"
             }
           ]
         },
@@ -175,17 +190,20 @@
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/21.png"
+              "src": "images/candles/opt/21.webp",
+              "full": "images/candles/opt/21.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/22.jpg"
+              "src": "images/candles/opt/22.webp",
+              "full": "images/candles/opt/22.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/23.jpg"
+              "src": "images/candles/opt/23.webp",
+              "full": "images/candles/opt/23.full.webp"
             }
           ]
         },
@@ -196,17 +214,20 @@
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/24.jpg"
+              "src": "images/candles/opt/24.webp",
+              "full": "images/candles/opt/24.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/25.jpg"
+              "src": "images/candles/opt/25.webp",
+              "full": "images/candles/opt/25.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/26.png"
+              "src": "images/candles/opt/26.webp",
+              "full": "images/candles/opt/26.full.webp"
             }
           ]
         },
@@ -217,17 +238,20 @@
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/27.png"
+              "src": "images/candles/opt/27.webp",
+              "full": "images/candles/opt/27.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/28.jpg"
+              "src": "images/candles/opt/28.webp",
+              "full": "images/candles/opt/28.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/29.jpg"
+              "src": "images/candles/opt/29.webp",
+              "full": "images/candles/opt/29.full.webp"
             }
           ]
         },
@@ -238,17 +262,20 @@
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/30.jpg"
+              "src": "images/candles/opt/30.webp",
+              "full": "images/candles/opt/30.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/31.png"
+              "src": "images/candles/opt/31.webp",
+              "full": "images/candles/opt/31.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/32.jpg"
+              "src": "images/candles/opt/32.webp",
+              "full": "images/candles/opt/32.full.webp"
             }
           ]
         },
@@ -259,17 +286,20 @@
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/33.jpg"
+              "src": "images/candles/opt/33.webp",
+              "full": "images/candles/opt/33.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/34.jpg"
+              "src": "images/candles/opt/34.webp",
+              "full": "images/candles/opt/34.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/35.png"
+              "src": "images/candles/opt/35.webp",
+              "full": "images/candles/opt/35.full.webp"
             }
           ]
         },
@@ -280,17 +310,20 @@
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/36.webp"
+              "src": "images/candles/opt/36.webp",
+              "full": "images/candles/opt/36.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/37.webp"
+              "src": "images/candles/opt/37.webp",
+              "full": "images/candles/opt/37.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/38.png"
+              "src": "images/candles/opt/38.webp",
+              "full": "images/candles/opt/38.full.webp"
             }
           ]
         },
@@ -301,17 +334,20 @@
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/39.png"
+              "src": "images/candles/opt/39.webp",
+              "full": "images/candles/opt/39.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/40.jpg"
+              "src": "images/candles/opt/40.webp",
+              "full": "images/candles/opt/40.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/41.png"
+              "src": "images/candles/opt/41.webp",
+              "full": "images/candles/opt/41.full.webp"
             }
           ]
         },
@@ -322,17 +358,20 @@
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/42.png"
+              "src": "images/candles/opt/42.webp",
+              "full": "images/candles/opt/42.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/43.jpg"
+              "src": "images/candles/opt/43.webp",
+              "full": "images/candles/opt/43.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/44.jpg"
+              "src": "images/candles/opt/44.webp",
+              "full": "images/candles/opt/44.full.webp"
             }
           ]
         },
@@ -343,17 +382,140 @@
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/45.jpg"
+              "src": "images/candles/opt/45.webp",
+              "full": "images/candles/opt/45.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/46.jpg"
+              "src": "images/candles/opt/46.webp",
+              "full": "images/candles/opt/46.full.webp"
             },
             {
               "col": "col-md-4",
               "variant": "default",
-              "src": "images/candles/47.jpg"
+              "src": "images/candles/opt/47.webp",
+              "full": "images/candles/opt/47.full.webp"
+            }
+          ]
+        },
+        {
+          "marginClass": "mb-5",
+          "columns": 3,
+          "items": [
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/opt/48-mojito-gel-candle.webp",
+              "full": "images/candles/opt/48-mojito-gel-candle.full.webp"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/opt/49-pink-flower-cupcake-candle.webp",
+              "full": "images/candles/opt/49-pink-flower-cupcake-candle.full.webp"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/opt/50-red-velvet-dessert-candle.webp",
+              "full": "images/candles/opt/50-red-velvet-dessert-candle.full.webp"
+            }
+          ]
+        },
+        {
+          "marginClass": "mb-5",
+          "columns": 3,
+          "items": [
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/opt/51-purple-grape-drink-candle.webp",
+              "full": "images/candles/opt/51-purple-grape-drink-candle.full.webp"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/opt/52-pink-shell-starfish-candle.webp",
+              "full": "images/candles/opt/52-pink-shell-starfish-candle.full.webp"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/opt/53-girl-floral-crown-candle-1.webp",
+              "full": "images/candles/opt/53-girl-floral-crown-candle-1.full.webp"
+            }
+          ]
+        },
+        {
+          "marginClass": "mb-5",
+          "columns": 3,
+          "items": [
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/opt/54-daisy-bouquet-candle.webp",
+              "full": "images/candles/opt/54-daisy-bouquet-candle.full.webp"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/opt/55-girl-floral-crown-candle-2.webp",
+              "full": "images/candles/opt/55-girl-floral-crown-candle-2.full.webp"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/opt/56-school-roses-book-candle-1.webp",
+              "full": "images/candles/opt/56-school-roses-book-candle-1.full.webp"
+            }
+          ]
+        },
+        {
+          "marginClass": "mb-5",
+          "columns": 3,
+          "items": [
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/opt/57-tropical-cocktail-candles-1.webp",
+              "full": "images/candles/opt/57-tropical-cocktail-candles-1.full.webp"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/opt/58-rose-candles-book-box.webp",
+              "full": "images/candles/opt/58-rose-candles-book-box.full.webp"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/opt/59-school-roses-book-candle-2.webp",
+              "full": "images/candles/opt/59-school-roses-book-candle-2.full.webp"
+            }
+          ]
+        },
+        {
+          "marginClass": "mb-5",
+          "columns": 3,
+          "items": [
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/opt/60-tropical-cocktail-candles-2.webp",
+              "full": "images/candles/opt/60-tropical-cocktail-candles-2.full.webp"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/opt/61-tropical-cocktail-candles-banner.webp",
+              "full": "images/candles/opt/61-tropical-cocktail-candles-banner.full.webp"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/opt/61-tropical-cocktail-candles-banner.webp",
+              "full": "images/candles/opt/61-tropical-cocktail-candles-banner.full.webp"
             }
           ]
         }

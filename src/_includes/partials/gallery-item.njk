@@ -8,25 +8,25 @@
   {% if item.variant == 'valentine' %}
   <div class="cream_box-valentine">
     <div class="cream_img{% if item.imgWrapperClass %} {{ item.imgWrapperClass }}{% endif %}">
-      <img alt="gallery-image" loading="lazy" src="/{{ item.src }}"{% if item.imageClass %} class="{{ item.imageClass }}"{% endif %}>
+      <img alt="gallery-image" loading="lazy" decoding="async" src="/{{ item.src }}" data-full="/{{ item.full or item.src }}"{% if item.imageClass %} class="{{ item.imageClass }}"{% endif %}>
     </div>
   </div>
   {% elif item.variant == 'halloween' %}
   <div class="cream_box-halloween">
     <div class="cream_img-halloween">
-      <img alt="gallery-image" loading="lazy" src="/{{ item.src }}">
+      <img alt="gallery-image" loading="lazy" decoding="async" src="/{{ item.src }}" data-full="/{{ item.full or item.src }}">
     </div>
   </div>
   {% elif item.variant == 'default' %}
   <div class="cream_box">
     <div class="cream_img{% if item.imgWrapperClass %} {{ item.imgWrapperClass }}{% endif %}">
-      <img alt="gallery-image" loading="lazy" src="/{{ item.src }}"{% if item.imageClass %} class="{{ item.imageClass }}"{% endif %}>
+      <img alt="gallery-image" loading="lazy" decoding="async" src="/{{ item.src }}" data-full="/{{ item.full or item.src }}"{% if item.imageClass %} class="{{ item.imageClass }}"{% endif %}>
     </div>
   </div>
   {% else %}
   <div>
     <div class="cream_img{% if item.imgWrapperClass %} {{ item.imgWrapperClass }}{% endif %}">
-      <img alt="gallery-image" loading="lazy" src="/{{ item.src }}"{% if item.imageClass %} class="{{ item.imageClass }}"{% endif %}>
+      <img alt="gallery-image" loading="lazy" decoding="async" src="/{{ item.src }}" data-full="/{{ item.full or item.src }}"{% if item.imageClass %} class="{{ item.imageClass }}"{% endif %}>
     </div>
   </div>
   {% endif %}

@@ -4,13 +4,15 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "npm run sync-galleries && eleventy",
+    "build": "npm run optimize-images && npm run sync-galleries && eleventy",
     "start": "eleventy --serve",
     "extract-galleries": "node scripts/extract-galleries.mjs",
-    "sync-galleries": "node scripts/sync-galleries-from-folders.mjs"
+    "sync-galleries": "node scripts/sync-galleries-from-folders.mjs",
+    "optimize-images": "node scripts/optimize-gallery-images.mjs"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.0.0",
-    "cheerio": "^1.0.0"
+    "cheerio": "^1.0.0",
+    "sharp": "^0.33.5"
   }
 }
