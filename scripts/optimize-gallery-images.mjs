@@ -22,6 +22,7 @@ function isExcluded(name) {
   const lower = name.toLowerCase();
   return (
     lower.includes("logo") ||
+    lower.includes("banner") ||
     lower.startsWith("main-logo") ||
     name === "opt"
   );
@@ -30,9 +31,27 @@ function isExcluded(name) {
 function listSources(folder) {
   const dir = join(root, "images", folder);
   if (!existsSync(dir)) return [];
-  return readdirSync(dir)
-    .filter((f) => IMAGE_EXT.test(f) && !isExcluded(f))
-    .sort((a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: "base" }));
+  const files = readdirSync(dir).filter(
+    (f) => IMAGE_EXT.test(f) && !isExcluded(f)
+  );
+
+  const byBase = new Map();
+  const rank = (name) => {
+    const ext = parse(name).ext.toLowerCase();
+    if (ext === ".png" || ext === ".jpg" || ext === ".jpeg") return 0;
+    if (ext === ".webp") return 1;
+    return 2;
+  };
+
+  for (const file of files) {
+    const base = parse(file).name;
+    const prev = byBase.get(base);
+    if (!prev || rank(file) < rank(prev)) byBase.set(base, file);
+  }
+
+  return [...byBase.values()].sort((a, b) =>
+    a.localeCompare(b, undefined, { numeric: true, sensitivity: "base" })
+  );
 }
 
 function needsRebuild(srcPath, outPath) {

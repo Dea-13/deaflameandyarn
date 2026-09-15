@@ -17,17 +17,37 @@ function isExcludedGalleryFile(name) {
   const lower = name.toLowerCase();
   return (
     lower.includes("logo") ||
+    lower.includes("banner") ||
     lower.startsWith("main-logo") ||
     lower === "mini-logo.webp" ||
     name === "opt"
   );
 }
 
+/** Prefer raster masters over sidecar .webp with the same basename. */
 function listImages(folder) {
   const dir = join(root, "images", folder);
-  return readdirSync(dir)
-    .filter((f) => IMAGE_EXT.test(f) && !isExcludedGalleryFile(f))
-    .sort((a, b) => a.localeCompare(b, undefined, { numeric: true, sensitivity: "base" }));
+  const files = readdirSync(dir).filter(
+    (f) => IMAGE_EXT.test(f) && !isExcludedGalleryFile(f)
+  );
+
+  const byBase = new Map();
+  const rank = (name) => {
+    const ext = parse(name).ext.toLowerCase();
+    if (ext === ".png" || ext === ".jpg" || ext === ".jpeg") return 0;
+    if (ext === ".webp") return 1;
+    return 2;
+  };
+
+  for (const file of files) {
+    const base = parse(file).name;
+    const prev = byBase.get(base);
+    if (!prev || rank(file) < rank(prev)) byBase.set(base, file);
+  }
+
+  return [...byBase.values()].sort((a, b) =>
+    a.localeCompare(b, undefined, { numeric: true, sensitivity: "base" })
+  );
 }
 
 function resolvePaths(folder, file) {

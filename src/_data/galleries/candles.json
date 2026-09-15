@@ -504,18 +504,6 @@
               "variant": "default",
               "src": "images/candles/opt/60-tropical-cocktail-candles-2.webp",
               "full": "images/candles/opt/60-tropical-cocktail-candles-2.full.webp"
-            },
-            {
-              "col": "col-md-4",
-              "variant": "default",
-              "src": "images/candles/opt/61-tropical-cocktail-candles-banner.webp",
-              "full": "images/candles/opt/61-tropical-cocktail-candles-banner.full.webp"
-            },
-            {
-              "col": "col-md-4",
-              "variant": "default",
-              "src": "images/candles/opt/61-tropical-cocktail-candles-banner.webp",
-              "full": "images/candles/opt/61-tropical-cocktail-candles-banner.full.webp"
             }
           ]
         }
