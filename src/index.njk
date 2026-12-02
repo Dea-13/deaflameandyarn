@@ -11,6 +11,9 @@ ogImage: https://deaflameandyarn.netlify.app/images/logo_original.webp
 ogUrl: https://deaflameandyarn.netlify.app/
 ogType: website
 favicon: /images/mini-logo.webp
+extraScripts: |
+  <canvas id="snow-canvas" aria-hidden="true"></canvas>
+  <script src="/js/falling-stars.js" defer></script>
 ---
 <div class="header_section">
   <div class="container">
@@ -29,7 +32,7 @@ favicon: /images/mini-logo.webp
           </div>
         </div>
         <div class="home-hero__media">
-          <img src="/{{ home.hero.image }}" alt="{{ home.hero.imageAlt }}" width="640" height="480" decoding="async">
+          <img src="/{{ home.hero.image }}" alt="{{ home.hero.imageAlt }}" width="768" height="1024" decoding="async">
         </div>
       </div>
     </div>

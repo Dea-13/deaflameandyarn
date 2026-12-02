@@ -466,7 +466,12 @@ button {
 
 .home-hero__media {
   position: relative;
-  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 0 0 auto;
   border-radius: 28px;
   overflow: hidden;
   background: rgba(255, 255, 255, 0.45);
@@ -491,10 +496,11 @@ button {
   position: relative;
   z-index: 1;
   display: block;
-  width: 100%;
+  width: auto;
+  max-width: 100%;
   height: auto;
-  max-height: 460px;
-  object-fit: cover;
+  max-height: min(70vh, 720px);
+  object-fit: contain;
   object-position: center;
 }
 
@@ -520,11 +526,13 @@ button {
 
   .home-hero__media {
     max-width: 520px;
-    margin: 0 auto;
+    margin-left: auto;
+    margin-right: auto;
   }
 
   .home-hero__media img {
-    max-height: 360px;
+    max-height: min(65vh, 560px);
+    object-fit: contain;
   }
 }
 
@@ -1960,6 +1968,31 @@ table .p-1 {
 .home-story__shot--b {
   grid-column: 2;
   grid-row: 2;
+}
+
+.home-story--toys .home-story__collage {
+  grid-template-rows: minmax(0, 1.35fr) auto;
+}
+
+.home-story--toys .home-story__shot--hero {
+  grid-row: 1;
+  grid-column: 1;
+}
+
+.home-story--toys .home-story__shot--a {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.home-story--toys .home-story__shot--b {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  min-height: 0;
+  aspect-ratio: 2.05 / 1;
+}
+
+.home-story--toys .home-story__shot--b img {
+  object-position: center;
 }
 
 .home-story__shot img {

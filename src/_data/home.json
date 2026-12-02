@@ -2,8 +2,8 @@
   "hero": {
     "title": "DeaFlame & Yarn",
     "lead": "Ръчно изработени свещи и плетива — уют, аромат и топлина в едно ателие.",
-    "image": "images/candles/61-tropical-cocktail-candles-banner.webp",
-    "imageAlt": "Ръчно изработени тропически свещи коктейли",
+    "image": "images/crochet/84-christmas-santa-banner.webp",
+    "imageAlt": "Ръчно плетен Дядо Коледа",
     "ctas": [
       { "label": "Свещи", "href": "candles.html", "primary": true },
       { "label": "Плетива", "href": "knitted-toys.html", "primary": false }
@@ -38,9 +38,9 @@
       "cta": "Разгледай плетивата",
       "ctaHref": "knitted-toys.html",
       "images": [
-        "images/crochet/opt/48-white-shell-bag-hanging.webp",
-        "images/crochet/opt/32.webp",
-        "images/crochet/opt/52-white-shell-bag-ocean.webp"
+        "images/crochet/opt/70-christmas-elf.webp",
+        "images/crochet/opt/83-christmas-mug-cozies.webp",
+        "images/crochet/opt/78-christmas-holders-set.webp"
       ]
     }
   },
