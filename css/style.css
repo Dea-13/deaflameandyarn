@@ -1970,28 +1970,37 @@ table .p-1 {
   grid-row: 2;
 }
 
-.home-story--toys .home-story__collage {
+.home-story--toys .home-story__collage,
+.home-story--candles .home-story__collage {
   grid-template-rows: minmax(0, 1.35fr) auto;
 }
 
-.home-story--toys .home-story__shot--hero {
+.home-story--toys .home-story__shot--hero,
+.home-story--candles .home-story__shot--hero {
   grid-row: 1;
   grid-column: 1;
 }
 
-.home-story--toys .home-story__shot--a {
+.home-story--toys .home-story__shot--a,
+.home-story--candles .home-story__shot--a {
   grid-column: 2;
   grid-row: 1;
 }
 
-.home-story--toys .home-story__shot--b {
+.home-story--toys .home-story__shot--b,
+.home-story--candles .home-story__shot--b {
   grid-column: 1 / -1;
   grid-row: 2;
   min-height: 0;
   aspect-ratio: 2.05 / 1;
 }
 
-.home-story--toys .home-story__shot--b img {
+.home-story--candles .home-story__shot--b {
+  aspect-ratio: 2.78 / 1;
+}
+
+.home-story--toys .home-story__shot--b img,
+.home-story--candles .home-story__shot--b img {
   object-position: center;
 }
 

@@ -422,6 +422,30 @@
               "full": "images/candles/opt/60-tropical-cocktail-candles-2.full.webp"
             }
           ]
+        },
+        {
+          "marginClass": "mb-5",
+          "columns": 3,
+          "items": [
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/opt/62-christmas-gift-boxes.webp",
+              "full": "images/candles/opt/62-christmas-gift-boxes.full.webp"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/opt/63-christmas-cookie-candles.webp",
+              "full": "images/candles/opt/63-christmas-cookie-candles.full.webp"
+            },
+            {
+              "col": "col-md-4",
+              "variant": "default",
+              "src": "images/candles/opt/64-melting-snowman-candle.webp",
+              "full": "images/candles/opt/64-melting-snowman-candle.full.webp"
+            }
+          ]
         }
       ]
     }
